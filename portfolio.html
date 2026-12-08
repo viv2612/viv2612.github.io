@@ -12,74 +12,175 @@
 </head>
 <body class="portfolio-page marketing-home-page">
 
-  <nav class="navbar" aria-label="Primary navigation">
+  <nav class="navbar site-nav" aria-label="Primary navigation">
     <a class="marketing-home-brand" href="index.html" aria-label="Vivienne McGaha — Home">Vivienne McGaha</a>
-    <ul class="nav-links">
+    <ul class="nav-links" id="primary-links">
       <li><a href="portfolio.html">Portfolio</a></li>
       <li><a href="academics.html">Academics</a></li>
-      <li><a href="journal.html">Journal</a></li>
       <li><a href="research.html">Research</a></li>
+      <li><a href="journal.html">Journal</a></li>
       <li><a href="gallery.html">Gallery</a></li>
       <li><a href="cv.html">CV</a></li>
     </ul>
-    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+    <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-controls="primary-links" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </nav>
 
   <main class="marketing-portfolio-main">
-    <section class="portfolio-empty-stage" aria-labelledby="social-media-heading">
-      <img class="portfolio-sparkle portfolio-sparkle-social" src="images/gold-sparkle.svg" alt="" aria-hidden="true">
-      <h1 class="portfolio-page-title reveal-fall">Portfolio</h1>
-      <div class="portfolio-section-copy">
-        <h2 class="portfolio-section-heading" id="social-media-heading">Social Media</h2>
-        <p class="portfolio-section-description">I have managed and created content for over five different accounts, including <strong>@tbsbetaxi</strong> and <strong>@gatorbandpiccolos</strong>. My main focus is creating a brand theme and voice through consistent visuals, strategic planning, and media creation. I primarily work on Instagram and a little bit of Facebook. I plan content calendars; write captions; film and edit reels; design posts, stories, and highlights; and maintain a cohesive aesthetic.</p>
-        <p class="portfolio-section-description">My content currently generates 113,000+ combined views and 108 new followers in a 30-day period, with <strong>@tbsbetaxi</strong> reaching 68k views and <strong>@gatorbandpiccolos</strong> reaching 45k.</p>
-      </div>
-      <div class="portfolio-social-gallery reveal-fall" aria-label="Selected social media work">
-        <div class="portfolio-device portfolio-device-phone">
-          <video autoplay muted loop playsinline controls preload="metadata" aria-label="Gator Band Piccolos Instagram feed video" poster="images/marketing portfolio/social media/picc leadership.jpg">
-            <source src="images/marketing portfolio/social media/piccolo feed trimmed.mp4" type="video/mp4">
-          </video>
+    <section class="portfolio-cover" aria-labelledby="portfolio-title">
+      <div class="portfolio-wrap portfolio-cover-inner">
+        <div class="portfolio-cover-title">
+          <span aria-hidden="true">Portfolio</span>
+          <h1 id="portfolio-title">Portfolio</h1>
         </div>
-        <div class="portfolio-social-photos">
-          <img src="images/marketing portfolio/social media/tbs reel.jpg" alt="Tau Beta Sigma fall recruitment reel cover">
-          <img src="images/marketing portfolio/social media/tbs leadership.jpg" alt="Tau Beta Sigma Gator Band leadership post">
-          <img src="images/marketing portfolio/social media/picc band camp.jpg" alt="Gator Band Piccolos band camp post">
-          <img src="images/marketing portfolio/social media/tbs chapter meetup.png" alt="Tau Beta Sigma chapter meetup post">
+        <nav class="portfolio-jump-links" aria-label="Explore the portfolio">
+          <a href="#social-media-heading">Social Media <span aria-hidden="true">↓</span></a>
+          <a href="#uiux-design">Web &amp; UI Design <span aria-hidden="true">↓</span></a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="portfolio-work-section" aria-labelledby="social-media-title">
+      <div class="portfolio-wrap portfolio-sheet" id="social-media-heading">
+        <div class="portfolio-sheet-grid">
+          <div class="portfolio-sheet-notes">
+            <header class="portfolio-folder portfolio-social-folder">
+              <h2 id="social-media-title">Social Media</h2>
+              <p class="portfolio-role">Secretary &amp; Section Leader</p>
+            </header>
+            <div class="portfolio-note">
+              <h3>Responsibilities</h3>
+              <p>I managed and created content for more than five accounts on Instagram and Facebook, including <strong>@gatorbandpiccolos</strong> and <strong>@tbsbetaxi</strong>.</p>
+              <ul class="portfolio-skills" aria-label="Social media skills"><li>Content calendars</li><li>Caption writing</li><li>Reels</li><li>Visual design</li></ul>
+            </div>
+            <div class="portfolio-note portfolio-results">
+              <h3>30-day results</h3>
+              <dl>
+                <div><dt>Combined views</dt><dd>113,000+</dd></div>
+                <div><dt>New followers</dt><dd>108</dd></div>
+              </dl>
+              <p>Tau Beta Sigma reached 68K views and Gator Band Piccolos reached 45K.</p>
+            </div>
+          </div>
+          <div class="portfolio-project-media">
+            <h3>Social media samples</h3>
+            <div class="portfolio-media-strip">
+              <figure>
+                <div class="portfolio-phone-frame">
+                  <video autoplay muted loop playsinline controls preload="metadata" aria-label="Gator Band Piccolos Instagram feed video" poster="images/marketing portfolio/social media/picc leadership.jpg">
+                    <source src="images/marketing portfolio/social media/piccolo feed trimmed.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <figcaption><a href="images/marketing portfolio/social media/piccolo feed trimmed.mp4" target="_blank" rel="noopener">Instagram feed</a></figcaption>
+              </figure>
+              <div class="portfolio-post-thumbnails">
+                <figure>
+                  <a href="images/marketing portfolio/social media/tbs reel.jpg" target="_blank" rel="noopener">
+                    <img src="images/marketing portfolio/social media/tbs reel.jpg" width="399" height="698" alt="Tau Beta Sigma fall recruitment reel cover" loading="lazy">
+                  </a>
+                  <figcaption>Fall recruitment</figcaption>
+                </figure>
+                <figure>
+                  <a href="images/marketing portfolio/social media/picc band camp.jpg" target="_blank" rel="noopener">
+                    <img src="images/marketing portfolio/social media/picc band camp.jpg" width="1206" height="1937" alt="Gator Band Piccolos band camp post" loading="lazy">
+                  </a>
+                  <figcaption>Band camp</figcaption>
+                </figure>
+                <figure>
+                  <a href="images/marketing portfolio/social media/tbs leadership.jpg" target="_blank" rel="noopener">
+                    <img src="images/marketing portfolio/social media/tbs leadership.jpg" width="1206" height="1860" alt="Tau Beta Sigma Gator Band leadership post" loading="lazy">
+                  </a>
+                  <figcaption>Gator Band leadership</figcaption>
+                </figure>
+                <figure>
+                  <a href="images/marketing portfolio/social media/tbs chapter meetup.png" target="_blank" rel="noopener">
+                    <img src="images/marketing portfolio/social media/tbs chapter meetup.png" width="1080" height="1350" alt="Tau Beta Sigma chapter meetup post" loading="lazy">
+                  </a>
+                  <figcaption>Chapter meetup</figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="portfolio-followup-section" aria-labelledby="uiux-heading">
-      <img class="portfolio-sparkle portfolio-sparkle-uiux" src="images/gold-sparkle.svg" alt="" aria-hidden="true">
-      <div class="portfolio-uiux-gallery reveal-fall" aria-label="Selected UI and UX designs">
-        <div class="portfolio-uiux-column">
-          <a class="portfolio-device portfolio-device-desktop" href="https://tbsbetaxi.wixsite.com/home/officers" target="_blank" rel="noopener noreferrer" aria-label="View Tau Beta Sigma officers website (opens in a new tab)">
-            <div class="portfolio-desktop-screen"><img src="images/marketing portfolio/ui design/TBS executive board.png" alt="Tau Beta Sigma Beta Xi executive board webpage"></div>
-            <span class="portfolio-desktop-stand" aria-hidden="true"></span>
-            <svg class="portfolio-pc-cursor" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-              <path d="M16 12v27l7-7 6 11 6-3-6-10h10L16 12Z" fill="#fff" stroke="#1e2d48" stroke-width="2.5" stroke-linejoin="round"/>
-              <path d="M16 2v5M4 12h5M7 3l4 4M25 4l-4 4" stroke="#6fafe2" stroke-width="3" stroke-linecap="round"/>
-            </svg>
-          </a>
+    <section class="portfolio-work-section portfolio-web-section" id="uiux-design" aria-labelledby="uiux-heading">
+      <div class="portfolio-wrap portfolio-sheet">
+        <div class="portfolio-sheet-grid portfolio-web-grid">
+          <div class="portfolio-sheet-notes">
+            <header class="portfolio-folder">
+              <h2 id="uiux-heading">Web &amp; UI Design</h2>
+              <p class="portfolio-role">Hackathon Interface Designer &amp; Chapter Webmaster</p>
+            </header>
+
+            <section class="portfolio-note" aria-labelledby="web-responsibilities">
+              <h3 id="web-responsibilities">Responsibilities</h3>
+              <ul class="portfolio-responsibility-list">
+                <li>Designed the interface and user flow for <strong>DataFables</strong> during a 48-hour hackathon. The app placed third in the Entertainment track at Georgia Tech’s Hacklytics 2026 Golden Byte.</li>
+                <li>Designed and managed the <strong>Tau Beta Sigma</strong> chapter website for a network of more than 300 alumni, with a focus on clear navigation and cohesive branding.</li>
+              </ul>
+              <h4 class="portfolio-skills-heading">Skills learned</h4>
+              <ul class="portfolio-skills">
+                <li>Interface design</li>
+                <li>User flow</li>
+                <li>Navigation design</li>
+                <li>Branding</li>
+              </ul>
+            </section>
+          </div>
+
+          <div class="portfolio-web-projects">
+            <article class="portfolio-web-project" id="datafables-heading" aria-label="DataFables">
+              <div class="portfolio-project-screens">
+                <figure class="portfolio-screen">
+                  <a href="images/datafables.png" target="_blank" rel="noopener">
+                    <img src="images/datafables.png" width="1108" height="489" alt="DataFables app landing screen" loading="lazy">
+                  </a>
+                  <figcaption>Landing screen</figcaption>
+                </figure>
+                <figure class="portfolio-screen">
+                  <a href="images/marketing portfolio/ui design/datafables options.jfif" target="_blank" rel="noopener">
+                    <img src="images/marketing portfolio/ui design/datafables options.jfif" width="1126" height="839" alt="DataFables story customization screen" loading="lazy">
+                  </a>
+                  <figcaption>Story customization</figcaption>
+                </figure>
+              </div>
+            </article>
+
+            <article class="portfolio-web-project" id="tbs-website-heading" aria-label="Tau Beta Sigma">
+              <div class="portfolio-project-screens portfolio-website-screens">
+                <figure class="portfolio-screen portfolio-screen-monitor">
+                  <div class="portfolio-monitor">
+                    <a href="images/marketing portfolio/ui design/TBS home page.png" target="_blank" rel="noopener">
+                      <img src="images/marketing portfolio/ui design/TBS home page.png" width="1424" height="904" alt="Tau Beta Sigma Beta Xi website homepage" loading="lazy">
+                    </a>
+                    <div class="portfolio-monitor-stand" aria-hidden="true"></div>
+                  </div>
+                  <figcaption>Chapter homepage</figcaption>
+                </figure>
+                <figure class="portfolio-screen">
+                  <a href="images/marketing portfolio/ui design/TBS executive board.png" target="_blank" rel="noopener">
+                    <img src="images/marketing portfolio/ui design/TBS executive board.png" width="1241" height="853" alt="Tau Beta Sigma Beta Xi executive board webpage" loading="lazy">
+                  </a>
+                  <figcaption>Executive board page</figcaption>
+                </figure>
+              </div>
+              <a class="portfolio-site-link" href="https://tbsbetaxi.wixsite.com/home/officers" target="_blank" rel="noopener noreferrer">Visit the chapter website <span aria-hidden="true">↗</span></a>
+            </article>
+          </div>
         </div>
-        <div class="portfolio-uiux-column portfolio-uiux-thumbnails">
-          <img src="images/datafables.png" alt="DataFables app landing screen">
-          <img src="images/marketing portfolio/ui design/datafables options.jfif" alt="DataFables story customization screen">
-          <img src="images/marketing portfolio/ui design/TBS home page.png" alt="Tau Beta Sigma Beta Xi website homepage">
-        </div>
-      </div>
-      <div class="portfolio-uiux-copy">
-        <h2 class="portfolio-section-heading" id="uiux-heading">UI/UX Design</h2>
-        <p class="portfolio-uiux-description">As <strong>Webmaster</strong> for my Tau Beta Sigma chapter, I designed and managed a website representing a network of 300+ alumni, with a focus on clear navigation and cohesive branding. I also designed the interface and user flow for <strong>DataFables</strong> during a 48-hour hackathon; the app placed third in the Entertainment track at Georgia Tech's Hacklytics 2026 Golden Byte.</p>
       </div>
     </section>
   </main>
 
   <footer class="marketing-footer" id="contact">
     <div class="marketing-footer-inner">
-      <a class="marketing-footer-name" href="index.html" aria-label="Vivienne McGaha — Home">Vivienne McGaha</a>
+      <div class="marketing-footer-brand">
+        <a class="marketing-footer-name" href="index.html" aria-label="Vivienne McGaha — Home"><span>Vivienne</span> <span>McGaha</span></a>
+        <img class="marketing-footer-koi" src="images/footer-red-koi.png" width="480" height="426" alt="" loading="lazy">
+      </div>
       <div class="marketing-footer-connect">
         <p>Let's connect</p>
         <div class="marketing-footer-links" aria-label="Social and contact links">

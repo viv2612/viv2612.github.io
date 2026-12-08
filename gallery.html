@@ -6,110 +6,116 @@
   <title>Gallery — Vivienne McGaha</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&family=Special+Elite&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400..700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
 </head>
 <body class="gallery-page unified-page">
 
-  <!-- Signature -->
-  <div class="page-sig"><img src="images/redesign 1/signature paper tare.png" alt="vqm"><img src="images/redesign 1/leaves.png" class="page-sig-leaves" alt=""></div>
-
   <!-- ======= NAVIGATION ======= -->
-  <nav class="navbar" aria-label="Primary navigation">
+  <nav class="navbar site-nav" aria-label="Primary navigation">
     <a class="marketing-home-brand" href="index.html" aria-label="Vivienne McGaha — Home">Vivienne McGaha</a>
-    <ul class="nav-links">
+    <ul class="nav-links" id="primary-links">
       <li><a href="portfolio.html">Portfolio</a></li>
       <li><a href="academics.html">Academics</a></li>
-      <li><a href="journal.html">Journal</a></li>
       <li><a href="research.html">Research</a></li>
+      <li><a href="journal.html">Journal</a></li>
       <li><a href="gallery.html">Gallery</a></li>
       <li><a href="cv.html">CV</a></li>
     </ul>
-    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+    <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-controls="primary-links" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </nav>
 
   <!-- ======= GALLERY CONTENT ======= -->
-  <main class="page-main">
+  <main class="gallery-album">
+    <header class="gallery-album-header">
+      <h1>Gallery</h1>
+    </header>
 
-    <div class="section-header reveal-fall">
-      <div class="section-tape"></div>
-      <h2 class="section-title">Gallery</h2>
-      <p class="gallery-subtitle">Moments, Memories, and Little Snapshots</p>
+    <div class="gallery-album-grid">
+      <figure class="gallery-print gallery-print-featured">
+        <button type="button" class="gallery-print-open" aria-label="Enlarge L3Harris program management internship" aria-haspopup="dialog">
+          <img src="images/l3harris internship.jpg" width="3240" height="2160" alt="L3Harris program management internship" fetchpriority="high">
+        </button>
+        <figcaption>
+          <strong>L3Harris Program Management Internship</strong>
+          <small>Summer 2026</small>
+        </figcaption>
+      </figure>
+      <figure class="gallery-print">
+        <button type="button" class="gallery-print-open" aria-label="Enlarge 1st Hackathon" aria-haspopup="dialog">
+          <img src="images/1st Hackathon.png" width="773" height="1031" alt="1st Hackathon" loading="lazy">
+        </button>
+        <figcaption>
+          <strong>First Hackathon</strong>
+          <small>February 2026</small>
+        </figcaption>
+      </figure>
+      <figure class="gallery-print">
+        <button type="button" class="gallery-print-open" aria-label="Enlarge 1st Wind Symphony Concert" aria-haspopup="dialog">
+          <img src="images/1st Wind Symphony Concert.jpg" width="1215" height="1620" alt="1st Wind Symphony Concert" loading="lazy">
+        </button>
+        <figcaption>
+          <strong>First Wind Symphony Concert</strong>
+          <small>February 2026</small>
+        </figcaption>
+      </figure>
+      <figure class="gallery-print">
+        <button type="button" class="gallery-print-open" aria-label="Enlarge TBS Initiation" aria-haspopup="dialog">
+          <img src="images/TBS Initiation.jpg" width="1920" height="1280" alt="TBS Initiation" loading="lazy">
+        </button>
+        <figcaption>
+          <strong>Initiated in Tau Beta Sigma Honorary Music Sorority</strong>
+          <small>November 2025</small>
+        </figcaption>
+      </figure>
+      <figure class="gallery-print">
+        <button type="button" class="gallery-print-open" aria-label="Enlarge 1st FB Season" aria-haspopup="dialog">
+          <img src="images/1st FB Season.jpg" width="1215" height="1620" alt="1st FB Season" loading="lazy">
+        </button>
+        <figcaption>
+          <strong>First marching season in the Fightin' Gator Marching Band</strong>
+          <small>Fall 2025</small>
+        </figcaption>
+      </figure>
     </div>
 
-    <div class="gallery-grid">
-
-      <div class="gallery-item gallery-item-5">
-        <div class="washi-tape washi-caput"></div>
-        <div class="gallery-polaroid">
-          <img src="images/l3harris internship.jpg" alt="L3Harris program management internship" class="gallery-img" onclick="openLightbox(this)">
-          <p class="gallery-caption">L3Harris Program Management Internship</p>
-          <p class="polaroid-date">Summer 2026</p>
-        </div>
-      </div>
-
-      <div class="gallery-item gallery-item-2">
-        <div class="washi-tape washi-coffee"></div>
-        <div class="gallery-polaroid">
-          <img src="images/1st Hackathon.png" alt="1st Hackathon" class="gallery-img" onclick="openLightbox(this)">
-          <p class="gallery-caption">First Hackathon</p>
-          <p class="polaroid-date">February 2026</p>
-        </div>
-      </div>
-
-      <div class="gallery-item gallery-item-1">
-        <div class="washi-tape washi-slate"></div>
-        <div class="gallery-polaroid">
-          <img src="images/1st Wind Symphony Concert.jpg" alt="1st Wind Symphony Concert" class="gallery-img" onclick="openLightbox(this)">
-          <p class="gallery-caption">First Wind Symphony Concert</p>
-          <p class="polaroid-date">February 2026</p>
-        </div>
-      </div>
-
-      <div class="gallery-item gallery-item-3">
-        <div class="washi-tape washi-caput"></div>
-        <div class="gallery-polaroid">
-          <img src="images/TBS Initiation.jpg" alt="TBS Initiation" class="gallery-img" onclick="openLightbox(this)">
-          <p class="gallery-caption">Initiated in Tau Beta Sigma Honorary Music Sorority</p>
-          <p class="polaroid-date">November 2025</p>
-        </div>
-      </div>
-
-      <div class="gallery-item gallery-item-4">
-        <div class="washi-tape washi-tan"></div>
-        <div class="gallery-polaroid">
-          <img src="images/1st FB Season.jpg" alt="1st FB Season" class="gallery-img" onclick="openLightbox(this)">
-          <p class="gallery-caption">First marching season in the Fightin' Gator Marching Band</p>
-          <p class="polaroid-date">Fall 2025</p>
-        </div>
-      </div>
-
-    </div>
-
+    <dialog class="gallery-photo-dialog" aria-label="Enlarged gallery photo">
+      <form method="dialog">
+        <button type="submit" aria-label="Close photo" autofocus>×</button>
+      </form>
+      <img alt="">
+    </dialog>
   </main>
 
-  <!-- Lightbox -->
-  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
-    <img id="lightbox-img" src="" alt="">
-  </div>
-  <script>
-    function openLightbox(img) {
-      document.getElementById('lightbox-img').src = img.src;
-      document.getElementById('lightbox').classList.add('active');
-    }
-    function closeLightbox() {
-      document.getElementById('lightbox').classList.remove('active');
-    }
-    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+  <script type="module">
+    const album = document.querySelector('.gallery-album-grid');
+    const viewer = document.querySelector('.gallery-photo-dialog');
+    const fullPhoto = viewer.querySelector('img');
+
+    album.addEventListener('click', (event) => {
+      const button = event.target.closest('.gallery-print-open');
+      if (!button) return;
+
+      const photo = button.querySelector('img');
+      fullPhoto.src = photo.currentSrc || photo.src;
+      fullPhoto.alt = photo.alt;
+      viewer.showModal();
+    });
+
+    viewer.addEventListener('click', (event) => {
+      if (event.target === viewer) viewer.close();
+    });
   </script>
 
   <footer class="marketing-footer" id="contact">
     <div class="marketing-footer-inner">
-      <a class="marketing-footer-name" href="index.html" aria-label="Vivienne McGaha — Home">Vivienne McGaha</a>
+      <div class="marketing-footer-brand">
+        <a class="marketing-footer-name" href="index.html" aria-label="Vivienne McGaha — Home"><span>Vivienne</span> <span>McGaha</span></a>
+        <img class="marketing-footer-koi" src="images/footer-red-koi.png" width="480" height="426" alt="" loading="lazy">
+      </div>
       <div class="marketing-footer-connect">
         <p>Let's connect</p>
         <div class="marketing-footer-links" aria-label="Social and contact links">
@@ -119,7 +125,6 @@
           <a href="https://github.com/viv2612" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-
     </div>
     <p class="marketing-footer-note">Marketing, storytelling, and creative work from Gainesville, Florida.</p>
   </footer>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="156" viewBox="0 0 320 156">
+  <defs>
+    <linearGradient id="body" x2="0" y2="1">
+      <stop stop-color="#fcfaf1" />
+      <stop offset=".44" stop-color="#c9d2d9" />
+      <stop offset=".69" stop-color="#eef0e9" />
+      <stop offset="1" stop-color="#8799aa" />
+    </linearGradient>
+    <linearGradient id="lens-rim" x1=".18" y1=".04" x2=".81" y2=".98">
+      <stop stop-color="#fdfcf4" />
+      <stop offset=".46" stop-color="#b7c3cd" />
+      <stop offset="1" stop-color="#526781" />
+    </linearGradient>
+    <radialGradient id="glass" cx="38%" cy="33%" r="67%">
+      <stop stop-color="#6280a1" />
+      <stop offset=".54" stop-color="#2c4b70" />
+      <stop offset="1" stop-color="#141f36" />
+    </radialGradient>
+  </defs>
+  <g transform="rotate(-7 160 81)">
+    <path d="M54 34H211V28Q211 23 216 23H242Q247 23 247 28V34H262Q283 34 283 55V116Q283 136 263 136H55Q34 136 34 115V55Q34 34 54 34Z" fill="#faf6ee" stroke="#faf6ee" stroke-width="10" stroke-linejoin="round" />
+    <rect x="211" y="23" width="36" height="18" rx="5" fill="#8b2119" stroke="#653731" stroke-width="1.5" />
+    <path d="M216 27H240" fill="none" stroke="#e4a69c" stroke-width="1.6" stroke-linecap="round" />
+    <rect x="35" y="34" width="248" height="101" rx="19" fill="url(#body)" stroke="#536781" stroke-width="2" />
+    <path d="M53 38H264Q279 39 279 56V64H39V56Q39 38 53 38Z" fill="#f7f5ed" opacity=".67" />
+    <path d="M47 116Q51 127 62 129H257Q271 129 277 117" fill="none" stroke="#536781" stroke-width="1.6" opacity=".66" />
+    <path d="M255 67Q267 69 267 76V111Q263 117 253 117H237Q232 117 232 112V79Q232 69 242 67Z" fill="#6f8298" opacity=".76" />
+    <path d="M248 78V107M254 78V107M260 79V105" fill="none" stroke="#b6c4ce" stroke-width="1.6" stroke-linecap="round" />
+    <rect x="205" y="44" width="43" height="17" rx="4" fill="#fff3db" stroke="#72839a" stroke-width="1.5" />
+    <path d="M213 48V57M221 48V57M229 48V57M237 48V57" fill="none" stroke="#a8b3bf" stroke-width="1.3" />
+    <circle cx="193" cy="52.5" r="4.1" fill="#8b2119" />
+    <circle cx="191.9" cy="51.5" r="1.25" fill="#f3b4a2" />
+    <rect x="59" y="47" width="23" height="10" rx="3" fill="#4c627a" />
+    <rect x="63" y="50" width="14" height="3.5" rx="1.7" fill="#bfd1df" />
+    <circle cx="129" cy="87" r="45" fill="#536b84" stroke="#f9f6ea" stroke-width="1.5" />
+    <circle cx="129" cy="87" r="40" fill="url(#lens-rim)" stroke="#354965" stroke-width="2" />
+    <circle cx="129" cy="87" r="32.5" fill="#243650" stroke="#7289a1" stroke-width="1.6" />
+    <circle cx="129" cy="87" r="24.5" fill="url(#glass)" stroke="#131e32" stroke-width="2" />
+    <path d="M107 77Q116 65 132 68M135 106Q144 101 149 93" fill="none" stroke="#99bfdc" stroke-width="2.5" stroke-linecap="round" opacity=".65" />
+    <ellipse cx="120" cy="79" rx="5.3" ry="3.8" transform="rotate(-26 120 79)" fill="#dbe8ef" opacity=".76" />
+  </g>
+</svg>

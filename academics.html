@@ -7,154 +7,141 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&family=Special+Elite&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="stylesheet" href="styles.css">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
 </head>
 <body class="academics-page unified-page">
 
-  <!-- Signature -->
-  <div class="page-sig"><img src="images/redesign 1/signature paper tare.png" alt="vqm"><img src="images/redesign 1/academics plant.png" class="page-sig-leaves academics-plant" alt=""></div>
-
   <!-- ======= NAVIGATION ======= -->
-  <nav class="navbar" aria-label="Primary navigation">
+  <nav class="navbar site-nav" aria-label="Primary navigation">
     <a class="marketing-home-brand" href="index.html" aria-label="Vivienne McGaha — Home">Vivienne McGaha</a>
-    <ul class="nav-links">
+    <ul class="nav-links" id="primary-links">
       <li><a href="portfolio.html">Portfolio</a></li>
       <li><a href="academics.html">Academics</a></li>
-      <li><a href="journal.html">Journal</a></li>
       <li><a href="research.html">Research</a></li>
+      <li><a href="journal.html">Journal</a></li>
       <li><a href="gallery.html">Gallery</a></li>
       <li><a href="cv.html">CV</a></li>
     </ul>
-    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+    <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-controls="primary-links" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </nav>
 
   <!-- ======= ACADEMICS CONTENT ======= -->
   <main class="academics-main">
-
-    <div class="section-header reveal-fall">
-      <div class="section-tape"></div>
-      <h2 class="section-title">Academics</h2>
-      <p class="academics-bio">A Growing Record of Learning, Curiosity, and Progress</p>
-      <dl class="academic-header-facts" aria-label="University of Florida academic overview">
-        <div><dt>Program</dt><dd>BSBA — Marketing</dd></div>
-        <div><dt>GPA</dt><dd>3.83</dd></div>
-      </dl>
-    </div>
+    <header class="academic-hero">
+      <div class="academic-hero-inner">
+        <div>
+          <h1>Academics</h1>
+          <p class="academic-hero-university">University of Florida</p>
+          <dl class="academic-header-facts" aria-label="Academic overview">
+            <div><dt>Program</dt><dd>BSBA — Marketing</dd></div>
+            <div><dt>GPA</dt><dd>3.83</dd></div>
+            <div><dt>Minor</dt><dd>Sociology</dd></div>
+            <div><dt>Certificate</dt><dd>AI Fundamentals</dd></div>
+          </dl>
+        </div>
+        <a class="academic-record-link" href="#coursework-title">
+          <span class="academic-record-art" aria-hidden="true">
+            <span class="academic-record-disc">
+              <span class="academic-record-stars"></span>
+              <span class="academic-record-planets"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+              <span class="academic-record-sparkle academic-record-sparkle-top"></span>
+              <span class="academic-record-sparkle academic-record-sparkle-bottom"></span>
+            </span>
+            <span class="academic-record-arm"></span>
+          </span>
+          <span class="academic-record-label">Explore coursework <span aria-hidden="true">↓</span></span>
+        </a>
+      </div>
+    </header>
 
     <div class="academic-journey">
-      <section class="academic-coursework" aria-labelledby="coursework-title">
-        <div class="academic-section-heading">
-          <p class="academic-kicker">Coursework</p>
-          <h3 id="coursework-title">My Academic Journey</h3>
-        </div>
-        <div class="coursework-grid">
-          <article class="coursework-card coursework-card-current">
-            <p class="coursework-term">Fall 2026</p>
-            <ul>
-              <li><span>MAR3023</span> Principles of Marketing</li>
-              <li><span>GEB2216</span> Professional Writing in Business</li>
-              <li><span>MUN1110</span> Gator Band</li>
-              <li><span>CLP2001</span> Personal Growth</li>
-              <li><span>PUR3622</span> Social Media Management</li>
+      <section aria-labelledby="honors-title">
+        <h2 id="honors-title">University Honors</h2>
+        <ul class="academic-honors-list">
+          <li><strong>University Research Scholars Program</strong><small>Fall 2025</small></li>
+          <li><strong>Honors College</strong><small>Fall 2025</small></li>
+          <li><strong>Dean's List</strong><small>Fall 2025</small></li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="coursework-title">
+        <h2 id="coursework-title">Coursework</h2>
+        <div class="academic-terms">
+          <section class="academic-term">
+            <h3>Fall 2026</h3>
+            <ul class="academic-course-list">
+              <li><span>Principles of Marketing</span><small>MAR3023</small></li>
+              <li><span>Professional Writing in Business</span><small>GEB2216</small></li>
+              <li><span>Gator Band</span><small>MUN1110</small></li>
+              <li><span>Personal Growth</span><small>CLP2001</small></li>
+              <li><span>Social Media Management</span><small>PUR3622</small></li>
             </ul>
-          </article>
-          <article class="coursework-card coursework-card-compact">
-            <p class="coursework-term">Summer 2026</p>
-            <ul>
-              <li><span>ACG2071</span> Managerial Accounting</li>
+          </section>
+          <section class="academic-term">
+            <h3>Summer 2026</h3>
+            <ul class="academic-course-list">
+              <li><span>Managerial Accounting</span><small>ACG2071</small></li>
             </ul>
-          </article>
-          <article class="coursework-card">
-            <p class="coursework-term">Spring 2026</p>
-            <ul>
-              <li><span>ACG2021</span> Intro to Financial Accounting</li>
-              <li><span>QMB3250</span> Statistics for Business Decisions</li>
-              <li><span>BUL4443</span> Global Ethics in Business</li>
-              <li><span>COM2382</span> Communicating with AI</li>
-              <li><span>MAR2401</span> Sales Seminar</li>
-              <li><span>MUN1140</span> Wind Symphony</li>
+          </section>
+          <section class="academic-term">
+            <h3>Spring 2026</h3>
+            <ul class="academic-course-list">
+              <li><span>Intro to Financial Accounting</span><small>ACG2021</small></li>
+              <li><span>Statistics for Business Decisions</span><small>QMB3250</small></li>
+              <li><span>Global Ethics in Business</span><small>BUL4443</small></li>
+              <li><span>Communicating with AI</span><small>COM2382</small></li>
+              <li><span>Sales Seminar</span><small>MAR2401</small></li>
+              <li><span>Wind Symphony</span><small>MUN1140</small></li>
             </ul>
-          </article>
-          <article class="coursework-card">
-            <p class="coursework-term">Fall 2025</p>
-            <ul>
-              <li><span>QMB3302</span> Foundations of Business Analytics and AI</li>
-              <li><span>GEB2015</span> Business and You: Warrington Welcome</li>
-              <li><span>ISM3013</span> Introduction to Information Systems</li>
-              <li><span>HUM2930</span> Research and Creativity</li>
-              <li><span>ISC1010C</span> Secrets of Alchemy</li>
-              <li><span>MUN1110</span> Marching Band</li>
+          </section>
+          <section class="academic-term">
+            <h3>Fall 2025</h3>
+            <ul class="academic-course-list">
+              <li><span>Foundations of Business Analytics and AI</span><small>QMB3302</small></li>
+              <li><span>Business and You: Warrington Welcome</span><small>GEB2015</small></li>
+              <li><span>Introduction to Information Systems</span><small>ISM3013</small></li>
+              <li><span>Research and Creativity</span><small>HUM2930</small></li>
+              <li><span>Secrets of Alchemy</span><small>ISC1010C</small></li>
+              <li><span>Marching Band</span><small>MUN1110</small></li>
             </ul>
-          </article>
+          </section>
         </div>
       </section>
 
-      <section class="academic-honors" aria-labelledby="honors-title">
-        <div class="academic-section-heading">
-          <p class="academic-kicker">Current Milestones</p>
-          <h3 id="honors-title">University Honors</h3>
-        </div>
-        <div class="honors-grid">
-          <p><i class="fa-solid fa-award" aria-hidden="true"></i><span><strong>University Research Scholars Program</strong><small>Fall 2025</small></span></p>
-          <p><i class="fa-solid fa-award" aria-hidden="true"></i><span><strong>Honors College</strong><small>Fall 2025</small></span></p>
-          <p><i class="fa-solid fa-award" aria-hidden="true"></i><span><strong>Dean's List</strong><small>Fall 2025</small></span></p>
-        </div>
-      </section>
-
-      <section class="academic-highlights" aria-labelledby="high-school-title">
-        <div class="academic-photo-pair">
-          <figure class="academic-photo-card">
-            <button type="button" onclick="openLightbox(this.querySelector('img'))" aria-label="View graduation regalia photo">
-              <img src="images/valedictorian.jpg" alt="Vivienne wearing her graduation regalia">
-            </button>
-            <figcaption>Graduation Regalia</figcaption>
-          </figure>
-          <figure class="academic-photo-card academic-photo-card-offset">
-            <button type="button" onclick="openLightbox(this.querySelector('img'))" aria-label="View valedictorian speech photo">
-              <img src="images/val speech.png" alt="Vivienne delivering her valedictorian speech">
-            </button>
-            <figcaption>Valedictorian Speech</figcaption>
-          </figure>
-        </div>
-
-        <article class="high-school-summary">
-          <p class="academic-kicker">Where It Started</p>
-          <h3 id="high-school-title">Sickles High School</h3>
-          <p class="high-school-lead">Valedictorian, Class of 2025</p>
-          <div class="high-school-stats">
-            <p><strong>7.68</strong><span>Weighted GPA</span></p>
-            <p><strong>4.0</strong><span>Unweighted GPA</span></p>
-            <p><strong>5,000+</strong><span>Speech Attendees</span></p>
+      <details class="academic-archive" id="high-school-title">
+        <summary class="academic-disclosure">
+          <strong>Sickles High School</strong><span>Valedictorian, Class of 2025</span>
+        </summary>
+        <div class="academic-archive-body">
+          <div class="academic-archive-photos">
+            <figure>
+              <button type="button" onclick="openLightbox(this.querySelector('img'))" aria-label="View graduation regalia photo">
+                <img src="images/valedictorian.jpg" alt="Vivienne wearing her graduation regalia" loading="lazy">
+              </button>
+              <figcaption>Graduation regalia</figcaption>
+            </figure>
+            <figure>
+              <button type="button" onclick="openLightbox(this.querySelector('img'))" aria-label="View valedictorian speech photo">
+                <img src="images/val speech.png" alt="Vivienne delivering her valedictorian speech" loading="lazy">
+              </button>
+              <figcaption>Valedictorian speech</figcaption>
+            </figure>
           </div>
-          <div class="high-school-subjects">
-            <p><strong>STEM</strong> Biology, Chemistry, Calculus, Computer Science, Environmental Science, Physics, and Statistics</p>
-            <p><strong>Humanities</strong> Human Geography, U.S. History, World History, and Composition</p>
-            <p><strong>Business &amp; Social Science</strong> Macroeconomics, Microeconomics, and Psychology</p>
+          <div class="academic-archive-copy">
+            <h3>AP Coursework</h3>
+            <dl class="academic-archive-subjects">
+              <div><dt>STEM</dt><dd>Biology, Chemistry, Calculus, Computer Science, Environmental Science, Physics, and Statistics</dd></div>
+              <div><dt>Humanities</dt><dd>Human Geography, U.S. History, World History, and Composition</dd></div>
+              <div><dt>Business &amp; Social Science</dt><dd>Macroeconomics, Microeconomics, and Psychology</dd></div>
+            </dl>
           </div>
-        </article>
-      </section>
-
-      <section class="academic-honors" aria-labelledby="high-school-honors-title">
-        <div class="academic-section-heading">
-          <p class="academic-kicker">Earlier Milestones</p>
-          <h3 id="high-school-honors-title">High School Honors</h3>
         </div>
-        <div class="honors-grid">
-          <p><i class="fa-solid fa-award" aria-hidden="true"></i><span><strong>Valedictorian</strong><small>May 2025</small></span></p>
-          <p><i class="fa-solid fa-award" aria-hidden="true"></i><span><strong>President's Cup</strong><small>April 2025</small></span></p>
-          <p><i class="fa-solid fa-award" aria-hidden="true"></i><span><strong>Hillsborough All County Honor Band / Orchestra</strong><small>2020–2025</small></span></p>
-          <p><i class="fa-solid fa-award" aria-hidden="true"></i><span><strong>Florida All State Symphonic Band</strong><small>January 2025</small></span></p>
-          <p><i class="fa-solid fa-award" aria-hidden="true"></i><span><strong>USF Festival of Winds Honor Band</strong><small>December 2024</small></span></p>
-          <p><i class="fa-solid fa-award" aria-hidden="true"></i><span><strong>National Band and Orchestra Festival</strong><small>March 2024</small></span></p>
-        </div>
-        <a href="cv.html" class="academic-cv-link">View More on My CV <span aria-hidden="true">↗</span></a>
-      </section>
+      </details>
+      <a href="cv.html" class="academic-cv-link">View my CV <span aria-hidden="true">↗</span></a>
     </div>
-
   </main>
 
   <!-- Lightbox -->
@@ -176,7 +163,10 @@
 
   <footer class="marketing-footer" id="contact">
     <div class="marketing-footer-inner">
-      <a class="marketing-footer-name" href="index.html" aria-label="Vivienne McGaha — Home">Vivienne McGaha</a>
+      <div class="marketing-footer-brand">
+        <a class="marketing-footer-name" href="index.html" aria-label="Vivienne McGaha — Home"><span>Vivienne</span> <span>McGaha</span></a>
+        <img class="marketing-footer-koi" src="images/footer-red-koi.png" width="480" height="426" alt="" loading="lazy">
+      </div>
       <div class="marketing-footer-connect">
         <p>Let's connect</p>
         <div class="marketing-footer-links" aria-label="Social and contact links">

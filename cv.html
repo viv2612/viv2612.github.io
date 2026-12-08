@@ -6,290 +6,296 @@
   <title>CV — Vivienne McGaha</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&family=Special+Elite&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400..700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
 </head>
 <body class="cv-page unified-page">
 
-  <!-- Signature -->
-  <div class="page-sig"><img src="images/redesign 1/signature paper tare.png" alt="vqm"><img src="images/redesign 1/leaves.png" class="page-sig-leaves" alt=""></div>
-
   <!-- ======= NAVIGATION ======= -->
-  <nav class="navbar" aria-label="Primary navigation">
+  <nav class="navbar site-nav" aria-label="Primary navigation">
     <a class="marketing-home-brand" href="index.html" aria-label="Vivienne McGaha — Home">Vivienne McGaha</a>
-    <ul class="nav-links">
+    <ul class="nav-links" id="primary-links">
       <li><a href="portfolio.html">Portfolio</a></li>
       <li><a href="academics.html">Academics</a></li>
-      <li><a href="journal.html">Journal</a></li>
       <li><a href="research.html">Research</a></li>
+      <li><a href="journal.html">Journal</a></li>
       <li><a href="gallery.html">Gallery</a></li>
       <li><a href="cv.html">CV</a></li>
     </ul>
-    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+    <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-controls="primary-links" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </nav>
 
   <!-- ======= CV CONTENT ======= -->
-  <main class="page-main">
+  <main class="cv-resume-main">
+    <header class="cv-resume-header">
+      <div class="cv-resume-wrap">
+        <h1>CV</h1>
+        <p>Vivienne McGaha</p>
+      </div>
+    </header>
 
-    <!-- cv-download-wrap temporarily hidden
-    <div class="cv-download-wrap">
-      <a href="VQM_CV.pdf" download="VQM CV" class="cv-download-btn">
-        <i class="fas fa-download"></i> Download CV
-      </a>
-    </div>
-    -->
+    <div class="cv-resume-wrap cv-resume-layout">
+      <nav class="cv-resume-index" aria-label="CV sections">
+        <a href="#cv-education">Education <span aria-hidden="true">↓</span></a>
+        <a href="#cv-industry">Industry Experience <span aria-hidden="true">↓</span></a>
+        <a href="#cv-leadership">Leadership Experience <span aria-hidden="true">↓</span></a>
+        <a href="#cv-honors">Awards &amp; Honors <span aria-hidden="true">↓</span></a>
+      </nav>
 
-    <div class="cv-doc">
+      <div class="cv-resume-entries">
 
-      <!-- Education -->
-      <section class="cv-doc-section">
-        <h2 class="cv-doc-heading">Education</h2>
+        <!-- Education -->
+        <section class="cv-doc-section" aria-labelledby="cv-education">
+          <h2 class="cv-doc-heading" id="cv-education">Education</h2>
 
-        <div class="cv-entry-row">
-          <p class="cv-entry-date">August 2025 – Present</p>
-          <div class="cv-entry-body">
-            <p class="cv-entry-title">Bachelor of Science in Business Administration - Marketing</p>
-            <p class="cv-entry-org"><span class="cv-org-name">University of Florida</span>, Gainesville, FL</p>
-            <p class="cv-entry-meta">GPA: 3.83</p>
+          <div class="cv-entry-row">
+            <p class="cv-entry-date">August 2025 – Present</p>
+            <div class="cv-entry-body">
+              <h3 class="cv-entry-title">Bachelor of Science in Business Administration - Marketing</h3>
+              <p class="cv-entry-org"><span class="cv-org-name">University of Florida</span>, Gainesville, FL</p>
+              <p class="cv-entry-meta">GPA: 3.83</p>
+            </div>
           </div>
-        </div>
 
-        <div class="cv-entry-row">
-          <p class="cv-entry-date">August 2021 – May 2025</p>
-          <div class="cv-entry-body">
-            <p class="cv-entry-title">High School Diploma</p>
-            <p class="cv-entry-org"><span class="cv-org-name">Walter L. Sickles High School</span>, Tampa, FL</p>
-            <p class="cv-entry-meta">Weighted GPA: 7.68 &nbsp;|&nbsp; Unweighted GPA: 4.00 &nbsp;|&nbsp; Rank: 1/601</p>
+          <div class="cv-entry-row">
+            <p class="cv-entry-date">August 2021 – May 2025</p>
+            <div class="cv-entry-body">
+              <h3 class="cv-entry-title">High School Diploma</h3>
+              <p class="cv-entry-org"><span class="cv-org-name">Walter L. Sickles High School</span>, Tampa, FL</p>
+              <p class="cv-entry-meta">Weighted GPA: 7.68 &nbsp;|&nbsp; Unweighted GPA: 4.00 &nbsp;|&nbsp; Rank: 1/601</p>
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <!-- Industry Experience -->
-      <section class="cv-doc-section">
-        <h2 class="cv-doc-heading">Industry Experience</h2>
+        <!-- Industry Experience -->
+        <section class="cv-doc-section" aria-labelledby="cv-industry">
+          <h2 class="cv-doc-heading" id="cv-industry">Industry Experience</h2>
 
-        <div class="cv-entry-row">
-          <p class="cv-entry-date">May 2026 – July 2026</p>
-          <div class="cv-entry-body">
-            <p class="cv-entry-title">Program Management Intern</p>
-            <p class="cv-entry-org"><span class="cv-org-name">L3Harris</span>, Lynchburg, VA</p>
+          <div class="cv-entry-row">
+            <p class="cv-entry-date">May 2026 – July 2026</p>
+            <div class="cv-entry-body">
+              <h3 class="cv-entry-title">Program Management Intern</h3>
+              <p class="cv-entry-org"><span class="cv-org-name">L3Harris</span>, Lynchburg, VA</p>
+            </div>
           </div>
-        </div>
 
-        <div class="cv-entry-row">
-          <p class="cv-entry-date">November 2025 – Present</p>
-          <div class="cv-entry-body">
-            <p class="cv-entry-title">Research Assistant</p>
-            <p class="cv-entry-org"><span class="cv-org-name">Warrington College of Business</span>, Gainesville, FL</p>
+          <div class="cv-entry-row">
+            <p class="cv-entry-date">November 2025 – Present</p>
+            <div class="cv-entry-body">
+              <h3 class="cv-entry-title">Research Assistant</h3>
+              <p class="cv-entry-org"><span class="cv-org-name">Warrington College of Business</span>, Gainesville, FL</p>
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <!-- Leadership Experience -->
-      <section class="cv-doc-section">
-        <h2 class="cv-doc-heading">Leadership Experience</h2>
+        <!-- Leadership Experience -->
+        <section class="cv-doc-section" aria-labelledby="cv-leadership">
+          <h2 class="cv-doc-heading" id="cv-leadership">Leadership Experience</h2>
 
-        <div class="cv-entry-row">
-          <p class="cv-entry-date">May 2026 – Present</p>
-          <div class="cv-entry-body">
-            <p class="cv-entry-title">Piccolo Section Leader</p>
-            <p class="cv-entry-org"><span class="cv-org-name">Fightin' Gator Marching Band</span>, Gainesville, FL</p>
+          <div class="cv-entry-row">
+            <p class="cv-entry-date">May 2026 – Present</p>
+            <div class="cv-entry-body">
+              <h3 class="cv-entry-title">Piccolo Section Leader</h3>
+              <p class="cv-entry-org"><span class="cv-org-name">Fightin' Gator Marching Band</span>, Gainesville, FL</p>
+            </div>
           </div>
-        </div>
 
-        <div class="cv-entry-row">
-          <p class="cv-entry-date">April 2026 – Present</p>
-          <div class="cv-entry-body">
-            <p class="cv-entry-title">Secretary</p>
-            <p class="cv-entry-org"><span class="cv-org-name">Tau Beta Sigma Beta Xi</span>, Gainesville, FL</p>
+          <div class="cv-entry-row">
+            <p class="cv-entry-date">April 2026 – Present</p>
+            <div class="cv-entry-body">
+              <h3 class="cv-entry-title">Secretary</h3>
+              <p class="cv-entry-org"><span class="cv-org-name">Tau Beta Sigma Beta Xi</span>, Gainesville, FL</p>
+            </div>
           </div>
-        </div>
 
-        <div class="cv-entry-row">
-          <p class="cv-entry-date">January 2026 – April 2026</p>
-          <div class="cv-entry-body">
-            <p class="cv-entry-title">Webmaster</p>
-            <p class="cv-entry-org"><span class="cv-org-name">Tau Beta Sigma Beta Xi</span>, Gainesville, FL</p>
-            <p class="cv-entry-desc">Led a full redesign of the chapter website to improve usability and visual identity; co-managed the correspondence committee to coordinate cohesive social media content and messaging.</p>
+          <div class="cv-entry-row">
+            <p class="cv-entry-date">January 2026 – April 2026</p>
+            <div class="cv-entry-body">
+              <h3 class="cv-entry-title">Webmaster</h3>
+              <p class="cv-entry-org"><span class="cv-org-name">Tau Beta Sigma Beta Xi</span>, Gainesville, FL</p>
+              <p class="cv-entry-desc">Led a full redesign of the chapter website to improve usability and visual identity; co-managed the correspondence committee to coordinate cohesive social media content and messaging.</p>
+            </div>
           </div>
-        </div>
 
-        <div class="cv-entry-row">
-          <p class="cv-entry-date">September 2025 – April 2026</p>
-          <div class="cv-entry-body">
-            <p class="cv-entry-title">Networking Coordinator</p>
-            <p class="cv-entry-org"><span class="cv-org-name">Data Science and Informatics (DSI)</span>, Gainesville, FL</p>
-            <p class="cv-entry-desc">Cultivated partnerships with academic and industry professionals; co-organized the annual DSI symposium to facilitate networking and knowledge-sharing.</p>
+          <div class="cv-entry-row">
+            <p class="cv-entry-date">September 2025 – April 2026</p>
+            <div class="cv-entry-body">
+              <h3 class="cv-entry-title">Networking Coordinator</h3>
+              <p class="cv-entry-org"><span class="cv-org-name">Data Science and Informatics (DSI)</span>, Gainesville, FL</p>
+              <p class="cv-entry-desc">Cultivated partnerships with academic and industry professionals; co-organized the annual DSI symposium to facilitate networking and knowledge-sharing.</p>
+            </div>
           </div>
-        </div>
 
-        <div class="cv-entry-row">
-          <p class="cv-entry-date">August 2024 – May 2025</p>
-          <div class="cv-entry-body">
-            <p class="cv-entry-title">President</p>
-            <p class="cv-entry-org"><span class="cv-org-name">National Honor Society</span>, Tampa, FL</p>
-            <p class="cv-entry-desc">Directed weekly meetings for an 18-member officer board; organized service initiatives including a road adoption with Keep Tampa Bay Beautiful; planned and led engaging, educational meetings for 300+ members.</p>
+          <div class="cv-entry-row">
+            <p class="cv-entry-date">August 2024 – May 2025</p>
+            <div class="cv-entry-body">
+              <h3 class="cv-entry-title">President</h3>
+              <p class="cv-entry-org"><span class="cv-org-name">National Honor Society</span>, Tampa, FL</p>
+              <p class="cv-entry-desc">Directed weekly meetings for an 18-member officer board; organized service initiatives including a road adoption with Keep Tampa Bay Beautiful; planned and led engaging, educational meetings for 300+ members.</p>
+            </div>
           </div>
-        </div>
 
-        <div class="cv-entry-row">
-          <p class="cv-entry-date">May 2024 – May 2025</p>
-          <div class="cv-entry-body">
-            <p class="cv-entry-title">Band Captain</p>
-            <p class="cv-entry-org"><span class="cv-org-name">Sickles Marching Wall of Sound</span>, Tampa, FL</p>
-            <p class="cv-entry-desc">Oversaw drill execution and athletic clearance compliance for 250 members; contributed to visual design and coordination of marching performances; organized small ensembles across the band program.</p>
+          <div class="cv-entry-row">
+            <p class="cv-entry-date">May 2024 – May 2025</p>
+            <div class="cv-entry-body">
+              <h3 class="cv-entry-title">Band Captain</h3>
+              <p class="cv-entry-org"><span class="cv-org-name">Sickles Marching Wall of Sound</span>, Tampa, FL</p>
+              <p class="cv-entry-desc">Oversaw drill execution and athletic clearance compliance for 250 members; contributed to visual design and coordination of marching performances; organized small ensembles across the band program.</p>
+            </div>
           </div>
-        </div>
 
-        <div class="cv-entry-row">
-          <p class="cv-entry-date">April 2024 – April 2025</p>
-          <div class="cv-entry-body">
-            <p class="cv-entry-title">President</p>
-            <p class="cv-entry-org"><span class="cv-org-name">Rho Kappa National Social Studies Honor Society</span>, Tampa, FL</p>
-            <p class="cv-entry-desc">Reestablished the chapter at Sickles High School; coordinated and contributed 30+ hours of service supporting cultural and social studies initiatives.</p>
+          <div class="cv-entry-row">
+            <p class="cv-entry-date">April 2024 – April 2025</p>
+            <div class="cv-entry-body">
+              <h3 class="cv-entry-title">President</h3>
+              <p class="cv-entry-org"><span class="cv-org-name">Rho Kappa National Social Studies Honor Society</span>, Tampa, FL</p>
+              <p class="cv-entry-desc">Reestablished the chapter at Sickles High School; coordinated and contributed 30+ hours of service supporting cultural and social studies initiatives.</p>
+            </div>
           </div>
-        </div>
 
-        <div class="cv-entry-row">
-          <p class="cv-entry-date">August 2024 – April 2025</p>
-          <div class="cv-entry-body">
-            <p class="cv-entry-title">Vice President of Competitions</p>
-            <p class="cv-entry-org"><span class="cv-org-name">Mu Alpha Theta</span>, Tampa, FL</p>
-            <p class="cv-entry-desc">Organized and administered mock competitions for 50+ participants; prepared and managed testing materials to ensure efficient execution.</p>
+          <div class="cv-entry-row">
+            <p class="cv-entry-date">August 2024 – April 2025</p>
+            <div class="cv-entry-body">
+              <h3 class="cv-entry-title">Vice President of Competitions</h3>
+              <p class="cv-entry-org"><span class="cv-org-name">Mu Alpha Theta</span>, Tampa, FL</p>
+              <p class="cv-entry-desc">Organized and administered mock competitions for 50+ participants; prepared and managed testing materials to ensure efficient execution.</p>
+            </div>
           </div>
-        </div>
 
-        <div class="cv-entry-row">
-          <p class="cv-entry-date">May 2023 – May 2024</p>
-          <div class="cv-entry-body">
-            <p class="cv-entry-title">Section Leader</p>
-            <p class="cv-entry-org"><span class="cv-org-name">Sickles Marching Wall of Sound</span>, Tampa, FL</p>
-            <p class="cv-entry-desc">Mentored 20 flute and piccolo members through sectional instruction; expanded section Instagram presence to 400+ followers; designed and coordinated section apparel.</p>
+          <div class="cv-entry-row">
+            <p class="cv-entry-date">May 2023 – May 2024</p>
+            <div class="cv-entry-body">
+              <h3 class="cv-entry-title">Section Leader</h3>
+              <p class="cv-entry-org"><span class="cv-org-name">Sickles Marching Wall of Sound</span>, Tampa, FL</p>
+              <p class="cv-entry-desc">Mentored 20 flute and piccolo members through sectional instruction; expanded section Instagram presence to 400+ followers; designed and coordinated section apparel.</p>
+            </div>
           </div>
-        </div>
 
-        <div class="cv-entry-row">
-          <p class="cv-entry-date">August 2023 – May 2024</p>
-          <div class="cv-entry-body">
-            <p class="cv-entry-title">Precalculus Teaching Assistant</p>
-            <p class="cv-entry-org"><span class="cv-org-name">Mu Alpha Theta</span>, Tampa, FL</p>
-            <p class="cv-entry-desc">Provided instruction and academic support to 15 students; developed and compiled study resources to improve competition readiness.</p>
+          <div class="cv-entry-row">
+            <p class="cv-entry-date">August 2023 – May 2024</p>
+            <div class="cv-entry-body">
+              <h3 class="cv-entry-title">Precalculus Teaching Assistant</h3>
+              <p class="cv-entry-org"><span class="cv-org-name">Mu Alpha Theta</span>, Tampa, FL</p>
+              <p class="cv-entry-desc">Provided instruction and academic support to 15 students; developed and compiled study resources to improve competition readiness.</p>
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <!-- Awards & Honors -->
-      <section class="cv-doc-section">
-        <h2 class="cv-doc-heading">Awards &amp; Honors</h2>
+        <!-- Awards & Honors -->
+        <section class="cv-doc-section" aria-labelledby="cv-honors">
+          <h2 class="cv-doc-heading" id="cv-honors">Awards &amp; Honors</h2>
 
-        <div class="cv-entry-row">
-          <p class="cv-entry-date">Fall 2025</p>
-          <div class="cv-entry-body">
-            <p class="cv-entry-title">University Research Scholars Program (URSP)</p>
-            <p class="cv-entry-desc">Selected for the University of Florida's Undergraduate Research Scholars Program (URSP), representing the top 2% of students for academic excellence and research potential.</p>
+          <div class="cv-entry-row">
+            <p class="cv-entry-date">Fall 2025</p>
+            <div class="cv-entry-body">
+              <h3 class="cv-entry-title">University Research Scholars Program (URSP)</h3>
+              <p class="cv-entry-desc">Selected for the University of Florida's Undergraduate Research Scholars Program (URSP), representing the top 2% of students for academic excellence and research potential.</p>
+            </div>
           </div>
-        </div>
 
-        <div class="cv-entry-row">
-          <p class="cv-entry-date">Fall 2025</p>
-          <div class="cv-entry-body">
-            <p class="cv-entry-title">Dean's List</p>
-            <p class="cv-entry-desc">Achieved a 4.0 GPA while completing 14 credit hours across 6 courses.</p>
+          <div class="cv-entry-row">
+            <p class="cv-entry-date">Fall 2025</p>
+            <div class="cv-entry-body">
+              <h3 class="cv-entry-title">Dean's List</h3>
+              <p class="cv-entry-desc">Achieved a 4.0 GPA while completing 14 credit hours across 6 courses.</p>
+            </div>
           </div>
-        </div>
 
-        <div class="cv-entry-row">
-          <p class="cv-entry-date">May 2025</p>
-          <div class="cv-entry-body">
-            <p class="cv-entry-title">Valedictorian</p>
-            <p class="cv-entry-meta">4.0 Unweighted &nbsp;|&nbsp; 7.68 Weighted</p>
+          <div class="cv-entry-row">
+            <p class="cv-entry-date">May 2025</p>
+            <div class="cv-entry-body">
+              <h3 class="cv-entry-title">Valedictorian</h3>
+              <p class="cv-entry-meta">4.0 Unweighted &nbsp;|&nbsp; 7.68 Weighted</p>
+            </div>
           </div>
-        </div>
 
-        <div class="cv-entry-row">
-          <p class="cv-entry-date">April 2025</p>
-          <div class="cv-entry-body">
-            <p class="cv-entry-title">President's Cup</p>
-            <p class="cv-entry-desc">Performed as principal flautist in Washington D.C. for the U.S. Army Band "Pershing's Own".</p>
+          <div class="cv-entry-row">
+            <p class="cv-entry-date">April 2025</p>
+            <div class="cv-entry-body">
+              <h3 class="cv-entry-title">President's Cup</h3>
+              <p class="cv-entry-desc">Performed as principal flautist in Washington D.C. for the U.S. Army Band "Pershing's Own".</p>
+            </div>
           </div>
-        </div>
 
-        <div class="cv-entry-row">
-          <p class="cv-entry-date">January 2025</p>
-          <div class="cv-entry-body">
-            <p class="cv-entry-title">Florida All State Symphonic Band</p>
-            <p class="cv-entry-desc">Ranked as the 4th flautist in the state and performed alongside top 11th- and 12th-grade musicians from across Florida at the Tampa Convention Center.</p>
+          <div class="cv-entry-row">
+            <p class="cv-entry-date">January 2025</p>
+            <div class="cv-entry-body">
+              <h3 class="cv-entry-title">Florida All State Symphonic Band</h3>
+              <p class="cv-entry-desc">Ranked as the 4th flautist in the state and performed alongside top 11th- and 12th-grade musicians from across Florida at the Tampa Convention Center.</p>
+            </div>
           </div>
-        </div>
 
-        <div class="cv-entry-row">
-          <p class="cv-entry-date">December 2024</p>
-          <div class="cv-entry-body">
-            <p class="cv-entry-title">USF Festival of Winds Honor Band</p>
-            <p class="cv-entry-desc">Performed as principal flautist with other high school students across the southern region at the USF Music Concert Hall.</p>
+          <div class="cv-entry-row">
+            <p class="cv-entry-date">December 2024</p>
+            <div class="cv-entry-body">
+              <h3 class="cv-entry-title">USF Festival of Winds Honor Band</h3>
+              <p class="cv-entry-desc">Performed as principal flautist with other high school students across the southern region at the USF Music Concert Hall.</p>
+            </div>
           </div>
-        </div>
 
-        <div class="cv-entry-row">
-          <p class="cv-entry-date">March 2024</p>
-          <div class="cv-entry-body">
-            <p class="cv-entry-title">National Band and Orchestra Festival</p>
-            <p class="cv-entry-desc">Performed as principal flautist and piccolo at Carnegie Hall.</p>
+          <div class="cv-entry-row">
+            <p class="cv-entry-date">March 2024</p>
+            <div class="cv-entry-body">
+              <h3 class="cv-entry-title">National Band and Orchestra Festival</h3>
+              <p class="cv-entry-desc">Performed as principal flautist and piccolo at Carnegie Hall.</p>
+            </div>
           </div>
-        </div>
 
-        <div class="cv-entry-row">
-          <p class="cv-entry-date">January 2024</p>
-          <div class="cv-entry-body">
-            <p class="cv-entry-title">Florida Flute Association (FFA) Honors Choir</p>
-            <p class="cv-entry-desc">Performed as 1st Alto Flute.</p>
+          <div class="cv-entry-row">
+            <p class="cv-entry-date">January 2024</p>
+            <div class="cv-entry-body">
+              <h3 class="cv-entry-title">Florida Flute Association (FFA) Honors Choir</h3>
+              <p class="cv-entry-desc">Performed as 1st Alto Flute.</p>
+            </div>
           </div>
-        </div>
 
-        <div class="cv-entry-row">
-          <p class="cv-entry-date">July 2023</p>
-          <div class="cv-entry-body">
-            <p class="cv-entry-title">AP Scholar with Distinction</p>
+          <div class="cv-entry-row">
+            <p class="cv-entry-date">July 2023</p>
+            <div class="cv-entry-body">
+              <h3 class="cv-entry-title">AP Scholar with Distinction</h3>
+            </div>
           </div>
-        </div>
 
-        <div class="cv-entry-row">
-          <p class="cv-entry-date">May 2023</p>
-          <div class="cv-entry-body">
-            <p class="cv-entry-title">Master Musician</p>
-            <p class="cv-entry-desc">Completed an extensive flute music portfolio.</p>
+          <div class="cv-entry-row">
+            <p class="cv-entry-date">May 2023</p>
+            <div class="cv-entry-body">
+              <h3 class="cv-entry-title">Master Musician</h3>
+              <p class="cv-entry-desc">Completed an extensive flute music portfolio.</p>
+            </div>
           </div>
-        </div>
 
-        <div class="cv-entry-row">
-          <p class="cv-entry-date">May 2022</p>
-          <div class="cv-entry-body">
-            <p class="cv-entry-title">Nine Star Honor Band</p>
-            <p class="cv-entry-desc">Performed as principal flautist with other freshmen musicians across the state.</p>
+          <div class="cv-entry-row">
+            <p class="cv-entry-date">May 2022</p>
+            <div class="cv-entry-body">
+              <h3 class="cv-entry-title">Nine Star Honor Band</h3>
+              <p class="cv-entry-desc">Performed as principal flautist with other freshmen musicians across the state.</p>
+            </div>
           </div>
-        </div>
 
-        <div class="cv-entry-row">
-          <p class="cv-entry-date">2020–2025</p>
-          <div class="cv-entry-body">
-            <p class="cv-entry-title">Hillsborough All County Honor Band / Orchestra</p>
-            <p class="cv-entry-desc">Performed 1st Flute with other musicians throughout the county.</p>
+          <div class="cv-entry-row">
+            <p class="cv-entry-date">2020–2025</p>
+            <div class="cv-entry-body">
+              <h3 class="cv-entry-title">Hillsborough All County Honor Band / Orchestra</h3>
+              <p class="cv-entry-desc">Performed 1st Flute with other musicians throughout the county.</p>
+            </div>
           </div>
-        </div>
 
-      </section>
+        </section>
 
+      </div>
     </div>
 
   </main>
 
   <footer class="marketing-footer" id="contact">
     <div class="marketing-footer-inner">
-      <a class="marketing-footer-name" href="index.html" aria-label="Vivienne McGaha — Home">Vivienne McGaha</a>
+      <div class="marketing-footer-brand">
+        <a class="marketing-footer-name" href="index.html" aria-label="Vivienne McGaha — Home"><span>Vivienne</span> <span>McGaha</span></a>
+        <img class="marketing-footer-koi" src="images/footer-red-koi.png" width="480" height="426" alt="" loading="lazy">
+      </div>
       <div class="marketing-footer-connect">
         <p>Let's connect</p>
         <div class="marketing-footer-links" aria-label="Social and contact links">

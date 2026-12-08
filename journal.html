@@ -6,124 +6,125 @@
   <title>Journal — Vivienne McGaha</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&family=Special+Elite&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,700;1,500;1,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
 </head>
 <body class="journal-page unified-page">
 
-  <!-- Signature -->
-  <div class="page-sig"><img src="images/redesign 1/signature paper tare.png" alt="vqm"><img src="images/redesign 1/leaves.png" class="page-sig-leaves" alt=""></div>
-
   <!-- ======= NAVIGATION ======= -->
-  <nav class="navbar" aria-label="Primary navigation">
+  <nav class="navbar site-nav" aria-label="Primary navigation">
     <a class="marketing-home-brand" href="index.html" aria-label="Vivienne McGaha — Home">Vivienne McGaha</a>
-    <ul class="nav-links">
+    <ul class="nav-links" id="primary-links">
       <li><a href="portfolio.html">Portfolio</a></li>
       <li><a href="academics.html">Academics</a></li>
-      <li><a href="journal.html">Journal</a></li>
       <li><a href="research.html">Research</a></li>
+      <li><a href="journal.html">Journal</a></li>
       <li><a href="gallery.html">Gallery</a></li>
       <li><a href="cv.html">CV</a></li>
     </ul>
-    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+    <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-controls="primary-links" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </nav>
 
   <!-- ======= JOURNAL CONTENT ======= -->
-  <main class="page-main">
-
-    <div class="section-header reveal-fall">
-      <div class="section-tape"></div>
-      <h2 class="section-title">Journal</h2>
-      <p class="journal-subtitle">Thoughts, Reflections, and Little Lessons from Each Season</p>
-    </div>
-
-    <div class="journal-layout">
-
-      <!-- LEFT: featured entry + future cards -->
-      <div class="journal-left">
-
-        <!-- Featured entry -->
-        <div class="journal-featured card">
-          <div class="washi-tape washi-caput"></div>
-          <h3 class="journal-season">Fall 2025</h3>
-          <div class="journal-tags">
-            <span class="journal-tag">freshman year</span>
-            <span class="journal-tag">growth</span>
-            <span class="journal-tag">reflection</span>
-          </div>
-          <div class="journal-preview">
-            <p class="card-text">My first semester in college! This semester definitely rocked my world at first, but over time I learned to acclimatize. Finding a routine and learning how to say no to things was something I figured out the hard way.</p>
-          </div>
-          <div class="journal-full" id="fall2025-full" style="display:none;">
-            <p class="card-text">As usual, I struggled with comparing myself to others and feeling proud of my achievements. Starting as early as elementary school, so many things were framed as competitions with clear winners: science fair, Battle of the Books, and so on. I learned to measure my own capabilities and success by how much I outperformed or underperformed someone else.</p>
-            <p class="card-text">Although I'm still a competitive person (as you can definitely tell from my CliftonStrengths), I am learning to redefine success for myself! A quote I discovered that really hit me was: “own lane, own race, own pace.” There will always be someone smarter, stronger, and more charismatic than me, but each of us are on our own unique journey.</p>
-            <p class="card-text">Unrelated to all of that, I would highly recommend that every college freshman take a light course load their first fall semester! Spend time getting involved on campus and expanding your network. I think we, myself included, sometimes forget how much of a privilege it is to experience moments that we will later look back on so fondly and wish we could relive. Yes, you’re going to college for a degree, but you’re also going for the community and connections.</p>
-            <p class="card-text">Do not get too tied down to the version of yourself on paper; your resume will build with time!!</p>
-          </div>
-          <button class="journal-toggle-btn" onclick="toggleEntry('fall2025-full', this)">read full reflection ⟶</button>
+  <main class="journal-letter-main">
+    <div class="journal-letter-spread">
+      <h1 class="journal-letter-title">Journal</h1>
+      <nav class="journal-mailbox" id="journal-letters" aria-label="Journal letters" tabindex="-1">
+        <div class="journal-letter-bin">
+          <a class="journal-envelope" href="#fall2026-full" aria-controls="fall2026-full" aria-label="Fall 2026, coming soon">
+            <span>Fall 2026</span>
+            <span class="journal-envelope-seal" aria-hidden="true">♡</span>
+          </a>
+          <a class="journal-envelope" href="#summer2026-full" aria-controls="summer2026-full" aria-label="Summer 2026, coming soon">
+            <span>Summer 2026</span>
+            <span class="journal-envelope-seal" aria-hidden="true">♡</span>
+          </a>
+          <a class="journal-envelope" href="#spring2026-full" aria-controls="spring2026-full" aria-label="Spring 2026, coming soon">
+            <span>Spring 2026</span>
+            <span class="journal-envelope-seal" aria-hidden="true">♡</span>
+          </a>
+          <a class="journal-envelope" href="#fall2025-full" aria-controls="fall2025-full">
+            <span>Fall 2025</span>
+            <span class="journal-envelope-seal" aria-hidden="true">♡</span>
+          </a>
+          <span class="journal-bin-front" aria-hidden="true"><span>Letters</span></span>
         </div>
+      </nav>
 
-        <!-- Future entries row -->
-        <div class="journal-future-row">
-          <div class="journal-future-card card journal-card-blue">
-            <div class="washi-tape washi-tan"></div>
-            <h4 class="journal-future-season">Spring 2026</h4>
-            <p class="journal-future-text">coming soon</p>
+      <div class="journal-reader">
+        <p class="journal-reader-empty">Choose a letter to read.</p>
+        <article class="journal-letter" id="fall2025-full" tabindex="-1" aria-labelledby="fall2025-title">
+          <header>
+            <h2 id="fall2025-title">Fall 2025</h2>
+            <p class="journal-letter-topics">Freshman year · Growth · Reflection</p>
+          </header>
+          <div class="journal-letter-prose">
+            <p>My first semester in college! This semester definitely rocked my world at first, but over time I learned to acclimatize. Finding a routine and learning how to say no to things was something I figured out the hard way.</p>
+            <p>As usual, I struggled with comparing myself to others and feeling proud of my achievements. Starting as early as elementary school, so many things were framed as competitions with clear winners: science fair, Battle of the Books, and so on. I learned to measure my own capabilities and success by how much I outperformed or underperformed someone else.</p>
+            <p>Although I'm still a competitive person (as you can definitely tell from my CliftonStrengths), I am learning to redefine success for myself! A quote I discovered really hit me.</p>
+            <blockquote>“own lane, own race, own pace.”</blockquote>
+            <p>There will always be someone smarter, stronger, and more charismatic than me, but each of us are on our own unique journey.</p>
+            <p>Unrelated to all of that, I would highly recommend that every college freshman take a light course load their first fall semester! Spend time getting involved on campus and expanding your network. I think we, myself included, sometimes forget how much of a privilege it is to experience moments that we will later look back on so fondly and wish we could relive. Yes, you’re going to college for a degree, but you’re also going for the community and connections.</p>
+            <p>Do not get too tied down to the version of yourself on paper; your resume will build with time!!</p>
           </div>
-          <div class="journal-future-card card journal-card-sage">
-            <div class="washi-tape washi-caput"></div>
-            <h4 class="journal-future-season">Summer 2026</h4>
-            <p class="journal-future-text">coming soon</p>
-          </div>
-          <div class="journal-future-card card journal-card-beige">
-            <div class="washi-tape washi-slate"></div>
-            <h4 class="journal-future-season">Sophomore Year</h4>
-            <p class="journal-future-text">new challenges, new perspective</p>
-          </div>
-        </div>
+          <a class="journal-letter-return" href="#journal-letters"><span aria-hidden="true">←</span> Back to letters</a>
+        </article>
 
+        <article class="journal-letter" id="spring2026-full" tabindex="-1" aria-labelledby="spring2026-title">
+          <h2 id="spring2026-title">Spring 2026</h2>
+          <p class="journal-letter-prose">Coming soon.</p>
+          <a class="journal-letter-return" href="#journal-letters"><span aria-hidden="true">←</span> Back to letters</a>
+        </article>
+
+        <article class="journal-letter" id="summer2026-full" tabindex="-1" aria-labelledby="summer2026-title">
+          <h2 id="summer2026-title">Summer 2026</h2>
+          <p class="journal-letter-prose">Coming soon.</p>
+          <a class="journal-letter-return" href="#journal-letters"><span aria-hidden="true">←</span> Back to letters</a>
+        </article>
+
+        <article class="journal-letter" id="fall2026-full" tabindex="-1" aria-labelledby="fall2026-title">
+          <h2 id="fall2026-title">Fall 2026</h2>
+          <p class="journal-letter-prose">Coming soon.</p>
+          <a class="journal-letter-return" href="#journal-letters"><span aria-hidden="true">←</span> Back to letters</a>
+        </article>
       </div>
 
-      <!-- RIGHT: journal index + band memories -->
-      <div class="journal-right">
+      <blockquote class="journal-side-quote">“everything you lose is a step you take”</blockquote>
 
-        <div class="journal-index card journal-card-navy">
-          <div class="washi-tape washi-tan"></div>
-          <h3 class="journal-index-title">gratitude list</h3>
-          <ul class="journal-index-list">
-            <li>♡ my friends</li>
-            <li>♡ marching band</li>
-            <li>♡ beta xi</li>
-            <li>♡ good health</li>
-            <li>♡ being in a safe environment</li>
+      <aside class="journal-margin-notes" aria-label="Journal notes">
+        <section class="journal-note journal-note-gratitude" aria-labelledby="journal-gratitude">
+          <h2 id="journal-gratitude">Gratitude list</h2>
+          <ul>
+            <li><span aria-hidden="true">♡</span> my friends</li>
+            <li><span aria-hidden="true">♡</span> marching band</li>
+            <li><span aria-hidden="true">♡</span> beta xi</li>
+            <li><span aria-hidden="true">♡</span> good health</li>
+            <li><span aria-hidden="true">♡</span> being in a safe environment</li>
           </ul>
-        </div>
+        </section>
 
-        <div class="journal-band card journal-card-kraft">
-          <div class="washi-tape washi-slate"></div>
-          <h3 class="journal-band-title">Bucket List</h3>
-          <p class="card-text">things i want to do this semester ✦</p>
-          <ul class="journal-index-list">
-            <li>☐ visit lake wauburg</li>
-            <li>☐ go to an away game</li>
-            <li>☐ spend more time doing research</li>
-            <li>☐ fall 2026 internship</li>
+        <section class="journal-note journal-note-bucket" aria-labelledby="journal-bucket">
+          <h2 id="journal-bucket">Bucket list</h2>
+          <ul>
+            <li><span aria-hidden="true">☐</span> USP Scholar</li>
+            <li><span aria-hidden="true">☐</span> Emerging Gator</li>
+            <li><span aria-hidden="true">☐</span> Gatorband Drum Major</li>
+            <li><span aria-hidden="true">☐</span> Publish in JUR</li>
           </ul>
-        </div>
-
-      </div>
-
+        </section>
+      </aside>
     </div>
-
   </main>
 
   <footer class="marketing-footer" id="contact">
     <div class="marketing-footer-inner">
-      <a class="marketing-footer-name" href="index.html" aria-label="Vivienne McGaha — Home">Vivienne McGaha</a>
+      <div class="marketing-footer-brand">
+        <a class="marketing-footer-name" href="index.html" aria-label="Vivienne McGaha — Home"><span>Vivienne</span> <span>McGaha</span></a>
+        <img class="marketing-footer-koi" src="images/footer-red-koi.png" width="480" height="426" alt="" loading="lazy">
+      </div>
       <div class="marketing-footer-connect">
         <p>Let's connect</p>
         <div class="marketing-footer-links" aria-label="Social and contact links">
@@ -137,17 +138,27 @@
     <p class="marketing-footer-note">Marketing, storytelling, and creative work from Gainesville, Florida.</p>
   </footer>
 
-  <script>
-    function toggleEntry(id, btn) {
-      const full = document.getElementById(id);
-      if (full.style.display === 'none') {
-        full.style.display = 'block';
-        btn.textContent = 'collapse ↑';
-      } else {
-        full.style.display = 'none';
-        btn.textContent = 'read full reflection ⟶';
+  <script type="module">
+    const letterBin = document.getElementById('journal-letters');
+    const envelopes = letterBin.querySelectorAll('a[aria-controls]');
+
+    function syncOpenLetter() {
+      for (const envelope of envelopes) {
+        envelope.setAttribute('aria-expanded', String(envelope.hash === location.hash));
       }
     }
+
+    letterBin.addEventListener('click', (event) => {
+      const envelope = event.target.closest('a[aria-controls]');
+      if (!envelope || envelope.hash !== location.hash || event.button !== 0 ||
+          event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+
+      event.preventDefault();
+      location.hash = letterBin.id;
+    });
+
+    window.addEventListener('hashchange', syncOpenLetter);
+    syncOpenLetter();
   </script>
   <script src="scripts.js"></script>
 </body>

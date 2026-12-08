@@ -17,18 +17,17 @@
   <div class="page-sig"><img src="images/redesign 1/signature paper tare.png" alt="vqm"><img src="images/redesign 1/leaves.png" class="page-sig-leaves" alt=""></div>
 
   <!-- ======= NAVIGATION ======= -->
-  <nav class="navbar">
-    <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About</a></li>
+  <nav class="navbar site-nav" aria-label="Primary navigation">
+    <a class="marketing-home-brand" href="index.html" aria-label="Vivienne McGaha — Home">Vivienne McGaha</a>
+    <ul class="nav-links" id="primary-links">
       <li><a href="portfolio.html">Portfolio</a></li>
       <li><a href="academics.html">Academics</a></li>
-      <li><a href="journal.html">Journal</a></li>
       <li><a href="research.html">Research</a></li>
+      <li><a href="journal.html">Journal</a></li>
       <li><a href="gallery.html">Gallery</a></li>
       <li><a href="cv.html">CV</a></li>
     </ul>
-    <button class="nav-toggle" aria-label="Toggle navigation">
+    <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-controls="primary-links" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </nav>
@@ -88,27 +87,23 @@
   </main>
 
   <!-- ======= FOOTER ======= -->
-  <footer class="footer" id="contact">
-    <img src="images/redesign 1/footer background.png?v=2" class="footer-bg-img" alt="">
-    <div class="footer-tape"></div>
-    <div class="footer-inner">
-      <p class="footer-name">Vivienne McGaha</p>
-      <div class="social-links">
-        <a href="https://www.linkedin.com/in/vivienne-mcgaha/" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
-          <i class="fab fa-linkedin-in"></i>
-        </a>
-        <a href="https://github.com/viv2612" target="_blank" rel="noopener" class="social-link" aria-label="GitHub">
-          <i class="fab fa-github"></i>
-        </a>
-        <a href="https://www.instagram.com/vqiaoo/" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
-          <i class="fab fa-instagram"></i>
-        </a>
-        <a href="mailto:vmcgaha@ufl.edu" class="social-link" aria-label="Email">
-          <i class="fas fa-envelope"></i>
-        </a>
+  <footer class="marketing-footer" id="contact">
+    <div class="marketing-footer-inner">
+      <div class="marketing-footer-brand">
+        <a class="marketing-footer-name" href="index.html" aria-label="Vivienne McGaha — Home"><span>Vivienne</span> <span>McGaha</span></a>
+        <img class="marketing-footer-koi" src="images/footer-red-koi.png" width="480" height="426" alt="" loading="lazy">
       </div>
-      <p class="footer-updated">last updated May 2026</p>
+      <div class="marketing-footer-connect">
+        <p>Let's connect</p>
+        <div class="marketing-footer-links" aria-label="Social and contact links">
+          <a href="https://www.linkedin.com/in/vivienne-mcgaha/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a href="https://www.instagram.com/vqiaoo/" target="_blank" rel="noopener">Instagram <span aria-hidden="true">↗</span></a>
+          <a href="mailto:vmcgaha@ufl.edu">Email <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/viv2612" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
     </div>
+    <p class="marketing-footer-note">Marketing, storytelling, and creative work from Gainesville, Florida.</p>
   </footer>
 
   <script src="scripts.js"></script>

@@ -7,106 +7,100 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&family=Special+Elite&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="stylesheet" href="styles.css">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
 </head>
 <body class="research-page unified-page">
 
-  <!-- Signature -->
-  <div class="page-sig"><img src="images/redesign 1/signature paper tare.png" alt="vqm"><img src="images/redesign 1/leaves.png" class="page-sig-leaves" alt=""></div>
-
   <!-- ======= NAVIGATION ======= -->
-  <nav class="navbar" aria-label="Primary navigation">
+  <nav class="navbar site-nav" aria-label="Primary navigation">
     <a class="marketing-home-brand" href="index.html" aria-label="Vivienne McGaha — Home">Vivienne McGaha</a>
-    <ul class="nav-links">
+    <ul class="nav-links" id="primary-links">
       <li><a href="portfolio.html">Portfolio</a></li>
       <li><a href="academics.html">Academics</a></li>
-      <li><a href="journal.html">Journal</a></li>
       <li><a href="research.html">Research</a></li>
+      <li><a href="journal.html">Journal</a></li>
       <li><a href="gallery.html">Gallery</a></li>
       <li><a href="cv.html">CV</a></li>
     </ul>
-    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+    <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-controls="primary-links" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </nav>
 
   <!-- ======= RESEARCH CONTENT ======= -->
-  <main class="page-main">
+  <main class="research-notebook-main">
+    <header class="research-notebook-header">
+      <h1>Research</h1>
+      <p>Research Assistant · UF Warrington College of Business</p>
+    </header>
 
-    <div class="section-header reveal-fall">
-      <div class="section-tape"></div>
-      <h2 class="section-title">Research</h2>
-      <p class="research-subtitle">Projects, Questions, and Findings I Am Exploring</p>
-    </div>
+    <div class="research-notebook">
+      <span class="research-notebook-spine" aria-hidden="true"></span>
+      <section class="research-notebook-page research-study" aria-labelledby="current-research-title">
+        <p class="research-notebook-label">Current research</p>
+        <h2 id="current-research-title">Home Spillover Effects on Work Effectiveness and Efficiency</h2>
+        <p class="research-notebook-meta"><strong>In progress</strong><span>November 2025 – Present</span></p>
 
-    <div class="research-showcase">
-      <section class="research-feature" aria-labelledby="current-research-title">
-        <div class="research-feature-main">
-          <p class="research-kicker">Current Research</p>
-          <h3 id="current-research-title">Home Spillover Effects on Work Effectiveness and Efficiency</h3>
-          <div class="research-project-meta">
-            <span class="research-status">In Progress</span>
-            <span class="research-date">November 2025 – Present</span>
-          </div>
-          <p class="research-summary">Exploring how positive and negative experiences at home influence an individual's effectiveness, efficiency, and overall performance at work.</p>
-        </div>
+        <h3>Research question</h3>
+        <p>How do positive and negative experiences at home influence effectiveness, efficiency, and overall performance at work?</p>
 
-        <div class="research-feature-details">
-          <h4>What I’m Working On</h4>
-          <ul class="research-responsibilities">
-            <li>Conducting literature searches, reviews, and summaries to identify relevant theoretical frameworks.</li>
-            <li>Designing and editing Qualtrics surveys aligned with the project’s research objectives.</li>
-            <li>Building Excel-based processes for datasets with 200+ columns to reduce manual sorting and improve analysis.</li>
-          </ul>
-          <div class="research-skills" aria-label="Current research skills">
-            <span class="skill-tag">Literature Review</span>
-            <span class="skill-tag">Survey Design</span>
-            <span class="skill-tag">Qualtrics</span>
-            <span class="skill-tag">Excel Analysis</span>
-          </div>
-        </div>
+        <h3>My contributions</h3>
+        <ul class="research-notebook-contributions">
+          <li>Search, review, and summarize the literature to identify relevant theoretical frameworks.</li>
+          <li>Design and edit Qualtrics surveys that support the study’s objectives.</li>
+          <li>Build Excel workflows for datasets with 200+ columns to reduce manual sorting and make analysis easier.</li>
+        </ul>
+
+        <ul class="research-notebook-tags" aria-label="Research skills">
+          <li>Literature review</li><li>Survey design</li><li>Qualtrics</li><li>Excel analysis</li>
+        </ul>
       </section>
 
-      <section class="research-poster-feature" aria-labelledby="poster-research-title">
-        <figure class="research-photo">
-          <div class="washi-tape washi-caput"></div>
-          <img src="images/ursp poster presentation.jpg" alt="Vivienne and her peers presenting their renewable energy research poster" onclick="openLightbox(this)">
+      <section class="research-notebook-page research-poster" aria-labelledby="poster-research-title">
+        <p class="research-notebook-label">Poster presentation</p>
+        <h2 id="poster-research-title">Renewable Energy at the University of Florida</h2>
+        <figure class="research-poster-print">
+          <button class="research-poster-open" type="button" aria-label="Enlarge the renewable energy poster" aria-haspopup="dialog">
+            <img src="images/ursp poster presentation.jpg" width="1024" height="768" alt="University of Florida research poster comparing wind and solar energy installations">
+          </button>
           <figcaption>Fall Research and Creativity Poster Symposium</figcaption>
         </figure>
-
-        <div class="research-poster-copy">
-          <p class="research-kicker">Poster Presentation</p>
-          <h3 id="poster-research-title">Renewable Energy at the University of Florida</h3>
-          <p class="research-poster-lead">Presented with four peers through the University Research Scholars Program.</p>
-          <p>Our team explored whether wind or solar power could help create a greener UF campus. We compared both renewable-energy options to determine which would be the most practical and effective fit for the university.</p>
-        </div>
+        <p>I presented this project with four peers through the University Research Scholars Program. We compared wind and solar power to see which would be the most practical and effective fit for a greener UF campus.</p>
       </section>
-
     </div>
 
+    <dialog class="research-photo-dialog" aria-label="Renewable energy research poster">
+      <form method="dialog">
+        <button type="submit" aria-label="Close poster" autofocus>×</button>
+      </form>
+      <img alt="">
+    </dialog>
   </main>
 
-  <!-- Lightbox -->
-  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
-    <img id="lightbox-img" src="" alt="">
-  </div>
-
   <script>
-    function openLightbox(img) {
-      document.getElementById('lightbox-img').src = img.src;
-      document.getElementById('lightbox').classList.add('active');
-    }
-    function closeLightbox() {
-      document.getElementById('lightbox').classList.remove('active');
-    }
-    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+    const posterButton = document.querySelector('.research-poster-open');
+    const posterDialog = document.querySelector('.research-photo-dialog');
+
+    posterButton.addEventListener('click', () => {
+      const preview = posterButton.querySelector('img');
+      const enlargedPhoto = posterDialog.querySelector('img');
+      enlargedPhoto.src = preview.currentSrc || preview.src;
+      enlargedPhoto.alt = preview.alt;
+      posterDialog.showModal();
+    });
+
+    posterDialog.addEventListener('click', (event) => {
+      if (event.target === posterDialog) posterDialog.close();
+    });
   </script>
 
   <footer class="marketing-footer" id="contact">
     <div class="marketing-footer-inner">
-      <a class="marketing-footer-name" href="index.html" aria-label="Vivienne McGaha — Home">Vivienne McGaha</a>
+      <div class="marketing-footer-brand">
+        <a class="marketing-footer-name" href="index.html" aria-label="Vivienne McGaha — Home"><span>Vivienne</span> <span>McGaha</span></a>
+        <img class="marketing-footer-koi" src="images/footer-red-koi.png" width="480" height="426" alt="" loading="lazy">
+      </div>
       <div class="marketing-footer-connect">
         <p>Let's connect</p>
         <div class="marketing-footer-links" aria-label="Social and contact links">

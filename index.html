@@ -3,128 +3,227 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Marketing Portfolio — Vivienne McGaha</title>
+  <title>Vivienne McGaha</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&family=Pinyon+Script&family=Special+Elite&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
 </head>
-<body class="marketing-home-page">
-
-  <nav class="navbar" aria-label="Primary navigation">
-    <a class="marketing-home-brand" href="index.html" aria-label="Vivienne McGaha — Home">Vivienne McGaha</a>
-    <ul class="nav-links">
-      <li><a href="portfolio.html">Portfolio</a></li>
-      <li><a href="academics.html">Academics</a></li>
-      <li><a href="journal.html">Journal</a></li>
-      <li><a href="research.html">Research</a></li>
-      <li><a href="gallery.html">Gallery</a></li>
-      <li><a href="cv.html">CV</a></li>
-    </ul>
-    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-  </nav>
+<body class="marketing-home-page personal-home-page">
 
   <main class="marketing-home-main">
-    <section class="marketing-section marketing-hero" id="home" aria-labelledby="marketing-portfolio-title">
-      <div class="marketing-hero-cloud" aria-hidden="true"></div>
-      <div class="marketing-hero-copy">
-        <img class="marketing-hero-star marketing-hero-star-one" src="images/gold-sparkle.svg" alt="">
-        <img class="marketing-hero-star marketing-hero-star-two" src="images/gold-sparkle.svg" alt="">
-        <p class="marketing-eyebrow"><span>Creator / Researcher / Musician</span><span class="marketing-eyebrow-line" aria-hidden="true"></span><span>Est. 2026</span></p>
-        <h1 class="marketing-title" id="marketing-portfolio-title"><span class="marketing-title-main">Marketing</span> <span class="marketing-title-script">Portfolio</span></h1>
-        <p class="marketing-description">my personal collection of creative works, research, memories, and academics</p>
-        <a class="marketing-portfolio-button" href="portfolio.html">View my portfolio</a>
+    <div class="home-masthead">
+      <div class="home-poster">
+        <nav class="navbar site-nav" aria-label="Primary navigation">
+          <a class="marketing-home-brand" href="index.html" aria-label="Vivienne McGaha — Home">Vivienne McGaha</a>
+          <ul class="nav-links" id="primary-links">
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="academics.html">Academics</a></li>
+            <li><a href="research.html">Research</a></li>
+            <li><a href="journal.html">Journal</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="cv.html">CV</a></li>
+          </ul>
+          <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-controls="primary-links" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </nav>
+
+        <section class="home-hero" id="home" aria-labelledby="home-title">
+          <h1 class="home-hero-title" id="home-title"><span>QI</span><span>AO</span></h1>
+          <div class="home-hero-copy">
+            <p class="home-hero-subtitle">Creator / Researcher / Musician</p>
+            <p class="home-hero-description">My personal collection of creative works, research, memories, and academics.</p>
+          </div>
+          <a class="home-hero-link" href="portfolio.html">View my portfolio</a>
+          <img class="home-hero-illustration" src="images/hero-red-lotus.png" width="1536" height="1024" alt="">
+          <span class="home-hero-side-text home-hero-side-text-left" lang="ja">個人サイト</span>
+          <span class="home-hero-side-text home-hero-side-text-right" lang="ja">創作・研究・音楽</span>
+        </section>
+
+        <nav class="home-poster-links" aria-label="Explore this page">
+          <a href="#biography">Biography</a>
+          <a href="#skills">Skills &amp; Certifications</a>
+          <a href="#contact">Let’s connect</a>
+        </nav>
       </div>
-    </section>
+    </div>
 
     <section class="marketing-section marketing-biography" id="biography" aria-labelledby="biography-title">
       <div class="marketing-biography-content">
-        <h2 class="marketing-section-title reveal-fall" id="biography-title">Biography <span class="biography-title-wave" aria-hidden="true">～～～～～～～～～～～～～～～～</span></h2>
-        <div class="marketing-biography-body">
-          <div class="marketing-biography-photo-cluster">
-            <img class="marketing-biography-sparkle marketing-biography-sparkle-one" src="images/gold-sparkle.svg" alt="">
-            <img class="marketing-biography-sparkle marketing-biography-sparkle-two" src="images/gold-sparkle.svg" alt="">
-            <img class="marketing-biography-sparkle marketing-biography-sparkle-three" src="images/gold-sparkle.svg" alt="">
-            <img class="marketing-biography-sparkle marketing-biography-sparkle-four" src="images/gold-sparkle.svg" alt="">
-            <figure class="marketing-biography-image reveal-fall">
-              <img src="images/biography image.png" alt="Vivienne smiling while seated outdoors">
-            </figure>
+        <div class="biography-folder-inserts" aria-hidden="true">
+          <span class="biography-folder-sheet"></span>
+          <span class="biography-folder-notepaper"></span>
+          <span class="biography-folder-clip"></span>
+          <span class="biography-folder-tabs"></span>
+          <img class="biography-folder-film" src="images/biography-film.svg" alt="">
+          <span class="biography-folder-mouse">
+            <svg viewBox="0 0 120 166" aria-hidden="true">
+              <defs>
+                <path id="biography-mouse-shell" d="M57 5C35 3 24 13 19 31C15 44 21 57 15 72C8 87 3 98 5 116C9 142 30 158 54 160C78 162 101 153 111 133C121 113 111 94 104 77C97 59 99 41 89 23C82 10 71 6 57 5Z" />
+                <clipPath id="biography-mouse-outline">
+                  <use href="#biography-mouse-shell" />
+                </clipPath>
+                <radialGradient id="biography-mouse-silver" cx="39%" cy="37%" r="74%">
+                  <stop stop-color="#e4e2dd" />
+                  <stop offset=".36" stop-color="#b0b1b5" />
+                  <stop offset=".72" stop-color="#81828b" />
+                  <stop offset="1" stop-color="#494c57" />
+                </radialGradient>
+                <linearGradient id="biography-mouse-buttons" x2="1" y2=".8">
+                  <stop stop-color="#eeeae3" />
+                  <stop offset=".5" stop-color="#babac0" />
+                  <stop offset="1" stop-color="#666976" />
+                </linearGradient>
+                <radialGradient id="biography-mouse-highlight">
+                  <stop stop-color="#f7f3ec" stop-opacity=".72" />
+                  <stop offset="1" stop-color="#f7f3ec" stop-opacity="0" />
+                </radialGradient>
+                <linearGradient id="biography-mouse-cable" gradientUnits="userSpaceOnUse" x1="54" y1="9" x2="32" y2="-11">
+                  <stop offset=".48" stop-color="#545762" />
+                  <stop offset=".75" stop-color="#545762" stop-opacity=".54" />
+                  <stop offset="1" stop-color="#545762" stop-opacity="0" />
+                </linearGradient>
+                <filter id="biography-mouse-grain">
+                  <feTurbulence type="fractalNoise" baseFrequency=".48" numOctaves="3" seed="4" />
+                  <feColorMatrix type="saturate" values="0" />
+                  <feComposite in2="SourceAlpha" operator="in" />
+                </filter>
+              </defs>
+              <path d="M54 9C55 1 49-8 43-10C39-12 36-11 32-11" fill="none" stroke="url(#biography-mouse-cable)" stroke-width="2.3" stroke-linecap="round" />
+              <use href="#biography-mouse-shell" fill="url(#biography-mouse-silver)" />
+              <g clip-path="url(#biography-mouse-outline)">
+                <path d="M13 3H97L98 64C86 64 77 61 69 62C54 64 45 72 33 73C24 73 17 71 12 68Z" fill="url(#biography-mouse-buttons)" />
+                <ellipse cx="44" cy="104" rx="34" ry="41" fill="url(#biography-mouse-highlight)" />
+                <path d="M101 74C97 86 102 95 105 108C115 145 83 157 49 159L109 170L127 105Z" fill="#434753" opacity=".28" />
+                <use href="#biography-mouse-shell" filter="url(#biography-mouse-grain)" opacity=".21" />
+                <path d="M14 68C32 78 42 72 53 66C70 56 82 63 98 64M55 5C60 15 58 23 58 33M61 54L60 62" fill="none" stroke="#535663" stroke-width="1.9" stroke-linecap="round" />
+                <path d="M17 71C36 79 45 74 56 68C68 62 80 63 91 66" fill="none" stroke="#eeeae4" stroke-width="1.5" opacity=".8" />
+                <path d="M21 35C21 22 29 13 40 10M11 108C10 122 18 133 27 140" fill="none" stroke="#faf4ea" stroke-width="2.3" stroke-linecap="round" opacity=".48" />
+              </g>
+              <use href="#biography-mouse-shell" fill="none" stroke="#585b67" stroke-width="1.5" />
+              <g transform="rotate(-6 60 43)">
+                <rect x="52" y="31" width="16" height="25" rx="7" fill="#525460" />
+                <rect x="55" y="33" width="10" height="21" rx="4.5" fill="#91929b" />
+                <path d="M56 37H64M55.5 41H64.5M55.5 45H64.5M56 49H64" fill="none" stroke="#424450" stroke-width="1.35" />
+              </g>
+            </svg>
+          </span>
+        </div>
+        <div class="biography-folder-stars" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </div>
+        <p class="biography-label">About me</p>
+        <header class="biography-intro">
+          <svg class="biography-brace" viewBox="0 0 12 100" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M11 2C5 2 6 15 6 27S6 46 1 50C6 54 6 61 6 73S5 98 11 98" vector-effect="non-scaling-stroke" />
+          </svg>
+          <p class="biography-greeting">Hi, I'm</p>
+          <h2 class="biography-name" id="biography-title"><span>Vivienne McGaha</span></h2>
+        </header>
+
+        <div class="marketing-biography-photo-cluster">
+          <span class="biography-lanyard-ribbon" aria-hidden="true"></span>
+          <figure class="marketing-biography-image">
+            <div class="biography-portrait-crop">
+              <img src="images/biography image.jpg" alt="Vivienne holding a camera in a mirror portrait" loading="lazy">
+            </div>
+            <span class="biography-lanyard" aria-hidden="true"></span>
+            <svg class="biography-heart-sticker" viewBox="0 0 32 30" aria-hidden="true">
+              <path d="M16 27C12 23 2 17 2 10A7 7 0 0 1 16 8 7 7 0 0 1 30 10C30 17 20 24 16 27Z" />
+              <path d="M6 11C6 8 8 6 10 6" fill="none" stroke="#e9a092" stroke-width="1.5" stroke-linecap="round" />
+            </svg>
+          </figure>
+          <div class="biography-contact">
+            <h3>Contact</h3>
+            <ul>
+              <li><a href="mailto:vmcgaha@ufl.edu">vmcgaha@ufl.edu</a></li>
+              <li><a href="https://www.linkedin.com/in/vivienne-mcgaha/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></li>
+              <li><time datetime="2006-07-31">07/31/2006</time></li>
+            </ul>
           </div>
-          <div class="marketing-biography-copy">
-            <p>Hi! My name is Vivienne, and I am a second-year marketing major at the University of Florida. I freelance college application reviews and serve as a social media manager for three organizations on campus. In my free time, you can find me behind a camera, editing on Canva, hanging out with friends, thrifting at local shops, and trying out new foods!</p>
-            <p>Currently, I'm building my skills in Canva and Lightroom. My next goal is to complete Adobe certifications, where I will learn how to use Photoshop, Illustrator, InDesign, and Firefly. I love reviewing analytics and creating new designs to keep content fresh and trendy. I am a huge advocate for focusing on brand voice and style.</p>
-            <p>I look forward to continuing to build my career in marketing and enhancing my skill set! I am passionate about using my strengths, leadership, and creativity to make a meaningful contribution to the world around me :)</p>
-          </div>
+          <a class="biography-portfolio" href="portfolio.html">Portfolio <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <div class="marketing-biography-copy">
+          <p>I'm a <strong>Sophomore Marketing Major</strong> with a minor in <strong>Sociology</strong> and certificate in <strong>AI fundamentals</strong>. Throughout my career, I have had the opportunity to design various <strong>social media assets</strong>, contribute to building <strong>brand identities</strong> for organizations, and contribute to <strong>management and marketing research</strong>.</p>
+          <p>I currently serve as a <strong>Research Assistant</strong> at UF's Warrington College of Business, where I am developing hypotheses related to <strong>brand positioning and self-image</strong>. I am constantly broadening my design mindset and creating work that reflects my personal creative signature. With a strong willingness to learn and innovate, I am ready to embrace challenges and deliver visual works that inspire audiences.</p>
         </div>
       </div>
     </section>
 
-    <section class="marketing-section marketing-skills" id="skills" aria-labelledby="skills-title">
-      <h2 class="marketing-section-title reveal-typewriter" id="skills-title">SKILLS &amp; CERTIFICATIONS</h2>
-      <div class="marketing-skills-layout">
-        <div class="marketing-skills-grid" role="list" aria-label="Software skills">
-        <article class="marketing-skill-card" role="listitem">
-          <img src="images/canva-wordmark.svg" alt="Canva" class="marketing-skill-logo marketing-skill-logo-wordmark">
-        </article>
-        <article class="marketing-skill-card" role="listitem">
-          <img src="images/slack-wordmark.svg" alt="Slack" class="marketing-skill-logo marketing-skill-logo-wordmark">
-        </article>
-        <article class="marketing-skill-card" role="listitem">
-          <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Microsoft_Office_2019_-_2024_logo.svg" alt="Microsoft Office" class="marketing-skill-logo marketing-skill-logo-wordmark">
-        </article>
-        <article class="marketing-skill-card" role="listitem">
-          <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Adobe_Photoshop_Lightroom_CC_logo.svg" alt="Adobe Lightroom" class="marketing-skill-logo marketing-skill-logo-wordmark marketing-skill-logo-square">
-        </article>
-        <article class="marketing-skill-card" role="listitem">
-          <img src="https://en.wikipedia.org/wiki/Special:Redirect/file/Mailchimp_logo.svg" alt="Mailchimp" class="marketing-skill-logo marketing-skill-logo-wordmark">
-        </article>
-        <article class="marketing-skill-card" role="listitem">
-          <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Google_Workspace_Logo.svg" alt="Google Workspace" class="marketing-skill-logo marketing-skill-logo-wordmark">
-        </article>
-        <article class="marketing-skill-card" role="listitem">
-          <div class="marketing-skill-lockup" aria-label="Meta Business Suite">
-            <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Meta_Platforms_Inc._logo.svg" alt="" class="marketing-skill-logo marketing-skill-logo-wordmark">
-            <span>Business Suite</span>
+    <section class="marketing-skills" id="skills" aria-labelledby="skills-title">
+      <p class="marketing-skills-scroll-hint">Scroll sideways to see the whole board.</p>
+      <div class="marketing-skills-scroller" role="region" aria-labelledby="skills-title" tabindex="0">
+        <div class="marketing-skills-inner">
+          <h2 class="marketing-skills-title" id="skills-title">Skills &amp;<br>Certifications</h2>
+          <div class="marketing-board-digicam" aria-hidden="true">
+            <img src="images/skills-digicam.svg" width="320" height="156" alt="" loading="lazy">
+            <svg class="marketing-board-bow" viewBox="0 0 76 58">
+              <path d="M32 23C28 36 16 42 12 53L25 49L30 57C35 47 42 35 42 25ZM40 24C45 38 56 42 61 55L63 46L74 48C68 36 55 32 45 22Z" fill="#8b2119" />
+              <path d="M32 20C20 9 4 3 3 16C2 26 16 34 34 28L42 28C59 34 74 25 72 14C69 2 55 9 44 20Z" fill="#a5332b" stroke="#6d1e19" stroke-width="1.4" />
+              <path d="M12 16C19 17 25 21 32 24M44 24C51 20 58 16 64 16" fill="none" stroke="#e5a599" stroke-width="1.4" stroke-linecap="round" />
+              <rect x="32" y="19" width="12" height="11" rx="3" fill="#75221b" stroke="#cf6e61" />
+            </svg>
           </div>
-        </article>
-        <article class="marketing-skill-card" role="listitem">
-          <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/CapCut_logo.svg" alt="CapCut" class="marketing-skill-logo marketing-skill-logo-wordmark">
-        </article>
-        <article class="marketing-skill-card" role="listitem">
-          <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Instagram_logo_2022.svg" alt="Instagram" class="marketing-skill-logo marketing-skill-logo-wordmark marketing-skill-logo-square">
-        </article>
-        </div>
-        <div class="marketing-certifications-grid" role="list" aria-label="Certifications">
-        <article class="marketing-certification" role="listitem">
-          <svg class="marketing-certification-ribbon marketing-certification-ribbon-dreamweaver" viewBox="0 0 24 24" aria-hidden="true">
-            <circle cx="12" cy="8" r="6"></circle>
-            <path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"></path>
-            <circle cx="12" cy="8" r="4"></circle>
-            <path class="marketing-certification-star" d="m12 5.1.86 1.74 1.92.28-1.39 1.35.33 1.91L12 9.48l-1.72.9.33-1.91-1.39-1.35 1.92-.28L12 5.1Z"></path>
+
+          <ul class="marketing-board-stickers" aria-label="Software skills" role="list">
+            <li class="marketing-board-sticker marketing-board-sticker-canva">
+              <img src="images/canva-wordmark.svg" alt="Canva" loading="lazy">
+            </li>
+            <li class="marketing-board-sticker marketing-board-sticker-instagram">Instagram</li>
+            <li class="marketing-board-sticker marketing-board-sticker-lightroom">
+              <img src="images/lightroom-logo.svg" alt="" loading="lazy">Adobe Lightroom
+            </li>
+            <li class="marketing-board-sticker marketing-board-sticker-slack">
+              <img src="images/slack-wordmark.svg" alt="Slack" loading="lazy">
+            </li>
+            <li class="marketing-board-sticker marketing-board-sticker-capcut">CapCut</li>
+            <li class="marketing-board-sticker marketing-board-sticker-mailchimp">Mailchimp</li>
+            <li class="marketing-board-sticker marketing-board-sticker-office">
+              <img src="images/microsoft-365-logo.svg" alt="" loading="lazy">Microsoft Office
+            </li>
+            <li class="marketing-board-sticker marketing-board-sticker-meta">Meta Business Suite</li>
+            <li class="marketing-board-sticker marketing-board-sticker-workspace">Google Workspace</li>
+          </ul>
+
+          <a class="marketing-board-research" href="research.html#current-research-title">Research &amp; Analysis <span aria-hidden="true">&#8599;</span></a>
+          <svg class="marketing-board-heart" viewBox="0 0 64 60" aria-hidden="true">
+            <defs>
+              <path id="skills-denim-heart" d="M32 54C26 49 5 36 5 19C5 5 23 1 32 15C41 1 59 5 59 19C59 36 38 49 32 54Z" />
+              <clipPath id="skills-denim-heart-crop"><use href="#skills-denim-heart" /></clipPath>
+            </defs>
+            <use href="#skills-denim-heart" fill="#31547a" />
+            <image href="images/skills-denim.jpg" x="-10" y="-12" width="92" height="92" clip-path="url(#skills-denim-heart-crop)" />
+            <use href="#skills-denim-heart" fill="none" stroke="#254667" stroke-width="1.5" />
+            <use href="#skills-denim-heart" transform="translate(4.8 4.5) scale(.85)" fill="none" stroke="#ead5ae" stroke-width="1.65" stroke-dasharray="2.2 2" />
           </svg>
-          <h3>Adobe Dreamweaver</h3>
-        </article>
-        <article class="marketing-certification" role="listitem">
-          <svg class="marketing-certification-ribbon marketing-certification-ribbon-excel" viewBox="0 0 24 24" aria-hidden="true">
-            <circle cx="12" cy="8" r="6"></circle>
-            <path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"></path>
-            <circle cx="12" cy="8" r="4"></circle>
-            <path class="marketing-certification-star" d="m12 5.1.86 1.74 1.92.28-1.39 1.35.33 1.91L12 9.48l-1.72.9.33-1.91-1.39-1.35 1.92-.28L12 5.1Z"></path>
-          </svg>
-          <h3>Microsoft Excel</h3>
-        </article>
-        <article class="marketing-certification" role="listitem">
-          <svg class="marketing-certification-ribbon marketing-certification-ribbon-html" viewBox="0 0 24 24" aria-hidden="true">
-            <circle cx="12" cy="8" r="6"></circle>
-            <path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"></path>
-            <circle cx="12" cy="8" r="4"></circle>
-            <path class="marketing-certification-star" d="m12 5.1.86 1.74 1.92.28-1.39 1.35.33 1.91L12 9.48l-1.72.9.33-1.91-1.39-1.35 1.92-.28L12 5.1Z"></path>
-          </svg>
-          <h3>Programming in HTML and CSS</h3>
-        </article>
+
+          <aside class="marketing-certifications" aria-labelledby="certifications-title">
+            <h3 id="certifications-title">Certifications</h3>
+            <ul class="marketing-certifications-list">
+              <li class="marketing-certification">
+                <span class="marketing-certification-seal" aria-hidden="true">&#10022;</span>
+                <div>
+                  <h4>Microsoft Office Specialist: Excel Associate</h4>
+                  <p>Microsoft &middot; <time datetime="2022">2022</time></p>
+                </div>
+              </li>
+              <li class="marketing-certification">
+                <span class="marketing-certification-seal" aria-hidden="true">&#10022;</span>
+                <div>
+                  <h4>MTA: Introduction to Programming Using HTML and CSS</h4>
+                  <p>Microsoft &middot; <time datetime="2021">2021</time></p>
+                </div>
+              </li>
+              <li class="marketing-certification">
+                <span class="marketing-certification-seal" aria-hidden="true">&#10022;</span>
+                <h4>Adobe Dreamweaver</h4>
+              </li>
+            </ul>
+          </aside>
         </div>
       </div>
     </section>
@@ -132,7 +231,10 @@
 
   <footer class="marketing-footer" id="contact">
     <div class="marketing-footer-inner">
-      <a class="marketing-footer-name" href="index.html" aria-label="Vivienne McGaha — Home">Vivienne McGaha</a>
+      <div class="marketing-footer-brand">
+        <a class="marketing-footer-name" href="index.html" aria-label="Vivienne McGaha — Home"><span>Vivienne</span> <span>McGaha</span></a>
+        <img class="marketing-footer-koi" src="images/footer-red-koi.png" width="480" height="426" alt="" loading="lazy">
+      </div>
       <div class="marketing-footer-connect">
         <p>Let's connect</p>
         <div class="marketing-footer-links" aria-label="Social and contact links">
